@@ -6,7 +6,7 @@
 
 ## Summary
 
-Rody Vilchez is an Applied ML Engineer who designs machine learning systems for non-ideal conditions: incomplete data, ambiguous objectives, and institutional constraints. At CIP (CGIAR) he builds production multi-agent platforms, multilingual GraphRAG, and evaluation infrastructure. Independently he studies measurement failure in urban ML: he is first author of a paper on crime prediction under reporting bias accepted at SIMBig 2026, and co-authored a multimodal architecture published in Springer CCIS.
+Rody Vilchez is an Applied ML Engineer who designs machine learning systems for non-ideal conditions: incomplete data, ambiguous objectives, and institutional constraints. At CIP (CGIAR) he builds production multi-agent platforms, multilingual GraphRAG, and evaluation infrastructure, operates the IT unit's MCP servers, and co-organized the AI-griculture Challenge 2026 hackathon. He is first author of a RISE AI Summit 2026 progress paper on governing AI when work and policy disagree. Independently he studies measurement failure in urban ML: he is first author of a paper on crime prediction under reporting bias accepted at SIMBig 2026, and co-authored a multimodal architecture published in Springer CCIS.
 
 ## Core Expertise
 
@@ -47,6 +47,11 @@ Period: Oct 2025 – Present
 - Architected and shipped a Microsoft Teams multi-agent platform on Copilot Studio for IT support and corporate services, with cross-domain delegation and escalation to tickets prefilled from conversational context and subject to human review
 - Built an agent-based evaluation suite where evaluator agents execute scenarios derived from operational records, combining deterministic regression, provider-agnostic LLM-as-judge scoring, and persona-driven simulation to attribute routing, delegation, and response-quality failures
 - Built end-to-end the document-intelligence layer powering a five-language agricultural GraphRAG over corpora with noisy OCR and irregular layouts: parsing, chunking, structured metadata extraction, embeddings, and vector storage
+- Part of the core organizing team of CIP's AI-griculture Challenge 2026 hackathon, responsible for data and operations. Prepared the Track 1 image benchmark (6,400+ field photos, 325 label conflicts resolved, reproducible CNN baselines) and released it on Hugging Face with gated access. Ran the blind team pre-selection and provisioned isolated GitHub, Hugging Face and cloud environments for about 70 external participants
+- Built and operates in production the IT unit's MCP servers (security awareness, LMS and uptime monitoring), with Entra ID single sign-on, containerized on a self-managed VPS
+- When a vendor component lost support, rebuilt the SLA metrics from historical ticket data and shipped the replacement to production
+- Found misconfigured cross-organization permissions during a Microsoft Graph integration test and wrote the security notice the Head of IT escalated
+- Designed and co-taught a Claude workshop for 13 IT staff (2 × 2 h), with a before-and-after knowledge assessment
 
 ## Experience — Visma LATAM
 
@@ -58,12 +63,19 @@ Period: Dec 2024 – Oct 2025
 - Built an LLM-driven agent that transforms functional specifications into executable end-to-end scenarios
 - Engineered DOM-aware selector and state extraction, integrating generated Cypress suites into Jenkins as regression coverage for critical workflows
 
+## Research — RISE 2026
+
+Paper: Who Decides the Process? Governing AI When Work and Policy Disagree (progress paper, first author; CIP and UPC)
+Venue: RISE AI Latin America Summit 2026, Santiago — presented at the Research Station
+
+Field pilot in CIP's IT unit: how to govern AI when observed practice, written procedure and vendor capability disagree. The model proposes, and deterministic code checks every finding against its source and routes each conflict to a human owner.
+
 ## Research — Infelix
 
 Full name: Infelix — Latent Urban Crime Risk under Reporting Bias
 Context: B.Sc. thesis research · UPC · 2025–2026
 Paper: What Survives an Uneven Record? Fine-Grained Crime Prediction under Reporting Bias: Evidence from Peru (first author)
-Venue: Accepted at SIMBig 2026, Springer CCIS (to appear)
+Venue: Accepted at SIMBig 2026, Springer CCIS (to appear); presented there by the author
 GitHub: https://github.com/R0SEWT/Crime-Prediction-Learn-under-Reporting-Bias
 
 Rody Vilchez built a Bayesian model over victimization surveys and an 11-source H3 geospatial panel (Sentinel-2, VIIRS, OSM, WorldPop, Street View) to estimate crime risk across 43 Lima–Callao districts; census data were the only source that consistently improved predictions within districts. Features learned in Lima matched models with one year of local data in Arequipa and remained competitive in Cusco and Piura. Stress tests showed that record quality, not only architecture, determines when a system can be evaluated and transferred.
@@ -71,7 +83,7 @@ Rody Vilchez built a Bayesian model over victimization surveys and an 11-source 
 ## Research — Imitator
 
 Full name: Imitator — Multimodal Sign Language Model
-Venue: Published in Springer CCIS 2895 (2026); presented at WAILAMP 2025 and SIMBIG 2025
+Venue: Published in Springer CCIS 2895 (2026); presented at WAIMLAP 2025 and SIMBig 2025
 DOI: https://doi.org/10.1007/978-3-032-20322-9_23
 GitHub: https://github.com/nakato156/Multimodal-Sign-Language-Model
 

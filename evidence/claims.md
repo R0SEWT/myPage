@@ -75,6 +75,33 @@ Support references use one of these prefixes:
 - `supports`:
   - `vault_doc`: `cip_employment_2026_04`
 
+### sys-cip-mcp-001
+- `surface`: `both`
+- `publicable`: `yes`
+- `claim`: Built and operate in production the CIP IT unit's MCP servers (security awareness, LMS and uptime monitoring), with Entra ID single sign-on, containerized on a self-managed VPS (v1 in production since Nov 2026).
+- `supports`:
+  - `vault_doc`: `cip_mcp_servers_v1_approval_2026_11`
+  - _Note._ Generic wording (no affected institution, internal system names or internal figures),
+    approved by the author on 2026-11-28. Index the internal records in `.cv-vault/INDEX.md`.
+
+### sys-cip-sla-001
+- `surface`: `both`
+- `publicable`: `yes`
+- `claim`: When a vendor component of CIP's ticketing system lost support, rebuilt the SLA metrics from historical ticket data and shipped the replacement to production (2026).
+- `supports`:
+  - `vault_doc`: `cip_sla_replacement_2026`
+  - _Note._ Generic wording (no affected institution, internal system names or internal figures),
+    approved by the author on 2026-11-28. Index the internal records in `.cv-vault/INDEX.md`.
+
+### sys-cip-security-001
+- `surface`: `both`
+- `publicable`: `yes`
+- `claim`: Found misconfigured cross-organization permissions during a Microsoft Graph integration test and wrote the security notice CIP's Head of IT escalated (Sep 2026).
+- `supports`:
+  - `vault_doc`: `cip_security_notice_2026_09`
+  - _Note._ Generic wording (no affected institution, internal system names or internal figures),
+    approved by the author on 2026-11-28. Index the internal records in `.cv-vault/INDEX.md`.
+
 ### sys-visma-testgen-001
 - `surface`: `both`
 - `publicable`: `yes`
@@ -155,6 +182,14 @@ Support references use one of these prefixes:
 
 ## Research
 
+### res-rise-001
+- `surface`: `both`
+- `publicable`: `yes`
+- `claim`: First author of the progress paper "Who Decides the Process? Governing AI When Work and Policy Disagree" (5 authors, CIP and UPC), presented at the Research Station of the RISE AI Latin America Summit 2026, Santiago (21 Oct 2026). Field pilot in CIP's IT unit: how to govern AI when observed practice, written procedure and vendor capability disagree. The model proposes, and deterministic code checks each finding against its source and routes each conflict to a human owner.
+- `supports`:
+  - `vault_doc`: `rise_2026_acceptance_and_progress_paper`
+  - _Note._ The progress paper is not published; cite title and venue only, no pilot figures.
+
 ### res-infelix-001
 - `surface`: `both`
 - `publicable`: `yes`
@@ -173,7 +208,7 @@ Support references use one of these prefixes:
 ### res-infelix-003
 - `surface`: `both`
 - `publicable`: `yes`
-- `claim`: First author of "What Survives an Uneven Record? Fine-Grained Crime Prediction under Reporting Bias: Evidence from Peru" (with Christian Velasquez and Carlos Alarcon, UPC), accepted at SIMBig 2026 for Springer CCIS (to appear); it reports the Infelix transfer and evaluability results.
+- `claim`: First author of "What Survives an Uneven Record? Fine-Grained Crime Prediction under Reporting Bias: Evidence from Peru" (with Christian Velasquez and Carlos Alarcon, UPC), accepted at SIMBig 2026 for Springer CCIS (to appear) and presented there by the author; it reports the Infelix transfer and evaluability results.
 - `supports`:
   - `repo`: `https://github.com/R0SEWT/Crime-Prediction-Learn-under-Reporting-Bias`
   - _Note._ The repository is the paper's replication package; its README states the
@@ -183,7 +218,7 @@ Support references use one of these prefixes:
 ### res-imitator-001
 - `surface`: `both`
 - `publicable`: `yes`
-- `claim`: Co-authored the multimodal sign language translation system "Imitator", presented at WAILAMP 2025 and SIMBIG 2025 and published in Springer CCIS 2895 (2026), DOI 10.1007/978-3-032-20322-9_23.
+- `claim`: Co-authored the multimodal sign language translation system "Imitator", presented by the author at WAIMLAP 2025 and SIMBig 2025 and published in Springer CCIS 2895 (2026), DOI 10.1007/978-3-032-20322-9_23.
 - `supports`:
   - `paper`: `https://doi.org/10.1007/978-3-032-20322-9_23`
   - `repo`: `https://github.com/nakato156/Multimodal-Sign-Language-Model`
@@ -302,6 +337,24 @@ line — see `rv-486`.
   - `vault_doc`: `wtc_az_204t00`
 
 ## Activities
+
+### act-aigriculture-001
+- `surface`: `both`
+- `publicable`: `yes`
+- `claim`: Part of the core organizing team of CIP's AI-griculture Challenge 2026 hackathon, responsible for data and operations. Prepared the Track 1 image benchmark (6,400+ field photos, 325 label conflicts resolved, reproducible CNN baselines) and released it on Hugging Face with gated access. Ran the blind team pre-selection and provisioned isolated GitHub, Hugging Face and cloud environments for about 70 external participants.
+- `supports`:
+  - `vault_doc`: `cip_aigriculture_2026_records`
+  - _Note._ The organizer is CIP's Head of IT; do not write "organized the hackathon".
+    Confirm what the Hugging Face release contains before linking it.
+
+### act-cip-workshop-001
+- `surface`: `both`
+- `publicable`: `yes`
+- `claim`: Designed and co-taught a Claude workshop for 13 CIP IT staff (2 × 2 h), with a before-and-after knowledge assessment.
+- `supports`:
+  - `vault_doc`: `cip_claude_workshop_2026`
+  - _Note._ Generic wording (no affected institution, internal system names or internal figures),
+    approved by the author on 2026-11-28. Index the internal records in `.cv-vault/INDEX.md`.
 
 ### act-kp-volunteering-001
 - `surface`: `both`

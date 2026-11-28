@@ -10,8 +10,8 @@
 
 \cvheader{%
 Applied ML engineer working at the intersection of agent systems, retrieval, and evaluation under imperfect data.
-At CIP--CGIAR, I build production multi-agent platforms, multilingual GraphRAG, and evaluation infrastructure;
-independently, I study measurement failure in urban ML and co-authored a multimodal architecture published in Springer CCIS.
+At CIP--CGIAR, I build production multi-agent platforms, multilingual GraphRAG, and evaluation infrastructure,
+and operate the IT unit's MCP servers. Independently, I study measurement failure in urban ML and co-authored a multimodal architecture published in Springer CCIS.
 }{}
 
 \cvsection{Experience}
@@ -27,6 +27,18 @@ independently, I study measurement failure in urban ML and co-authored a multimo
   \item \lead{Multilingual GraphRAG} Built end-to-end the document-intelligence layer powering a five-language agricultural
   GraphRAG over corpora with noisy OCR and irregular layouts: parsing, chunking, structured metadata extraction,
   embeddings, and vector storage.
+  \item \lead{AI-griculture Challenge 2026} Part of the core organizing team of CIP's agricultural AI hackathon,
+  responsible for data and operations. Prepared the Track~1 image benchmark (6,400+ field photos, 325 label conflicts
+  resolved, reproducible CNN baselines) and released it on Hugging Face with gated access. Ran the blind team
+  pre-selection and provisioned isolated GitHub, Hugging Face and cloud environments for about 70 external participants.
+  \item \lead{MCP servers} Built and operate in production the IT unit's MCP servers (security awareness, LMS and
+  uptime monitoring), with Entra ID single sign-on, containerized on a self-managed VPS.
+  \item \lead{SLA reporting recovery} When a vendor component lost support, rebuilt the SLA metrics from historical
+  ticket data and shipped the replacement to production.
+  \item \lead{Security} Found misconfigured cross-organization permissions during a Microsoft Graph integration test
+  and wrote the security notice the Head of IT escalated.
+  \item \lead{AI enablement} Designed and co-taught a Claude workshop for 13 IT staff (2 $\times$ 2 h), with a
+  before-and-after knowledge assessment.
 \end{cvitems}
 
 \role{QA Trainee}{Visma LATAM}{Lima, Peru}{Dec 2024 -- Oct 2025}
@@ -38,8 +50,14 @@ independently, I study measurement failure in urban ML and co-authored a multimo
 \end{cvitems}
 
 \cvsection{Selected research and systems}
+\project{Who Decides the Process? Governing AI When Work and Policy Disagree}{RISE AI Summit 2026 $\cdot$ first author}
+\begin{cvitems}
+  \item Field pilot in CIP's IT unit: how to govern AI when observed practice, written procedure and vendor capability
+  disagree. The model proposes, and deterministic code checks every finding against its source and routes each
+  conflict to a human owner. Presented as a progress paper at the Research Station (Santiago).
+\end{cvitems}
 
-\project{Infelix --- Latent Urban Crime Risk under Reporting Bias}{UPC thesis, 2025--2026 $\cdot$ \href{https://github.com/R0SEWT/Crime-Prediction-Learn-under-Reporting-Bias}{SIMBig 2026 paper}}
+\project{Infelix --- Latent Urban Crime Risk under Reporting Bias}{UPC thesis, 2025--2026 $\cdot$ \href{https://github.com/R0SEWT/Crime-Prediction-Learn-under-Reporting-Bias}{paper presented at SIMBig 2026}}
 \begin{cvitems}
   \item \lead{Modeling unreported crime} Built a Bayesian model over victimization surveys and an 11-source H3 geospatial
   panel (Sentinel-2, VIIRS, OSM, WorldPop, and Street View) to estimate crime risk across 43 Lima--Callao districts;
@@ -49,7 +67,7 @@ independently, I study measurement failure in urban ML and co-authored a multimo
   when a system can be evaluated and transferred.
 \end{cvitems}
 
-\project{Multimodal Sign Language Model}{Springer CCIS 2895, 2026}
+\project{Multimodal Sign Language Model}{Springer CCIS 2895, 2026 $\cdot$ presented at SIMBig 2025 and WAIMLAP 2025}
 \begin{cvitems}
   \item Co-authored a published gloss-free multimodal architecture using latent queries and cross-attention to project 2D
   keypoints into a pretrained language model's embedding space, evaluated across Peruvian and Argentinian corpora.
@@ -81,9 +99,10 @@ independently, I study measurement failure in urban ML and co-authored a multimo
 2nd place, DataFest BCP $\times$ ESAN 2025 $\cdot$ SALA 2026 full scholarship
 
 \cvsection{Technical focus}
-\textbf{Retrieval and agents:} LlamaIndex, Qdrant, Copilot Studio, Power Automate, multi-agent orchestration\par
+\textbf{Retrieval and agents:} LlamaIndex, Qdrant, Copilot Studio, Power Automate, MCP, multi-agent orchestration\par
 \textbf{Evaluation and research:} Python, PyTorch, scikit-learn, LLM-as-judge, experimental design, robustness and uncertainty\par
-\textbf{Data and backend:} FastAPI, H3, DuckDB, PostgreSQL, ETL, REST APIs, Docker, GitHub Actions, Linux\par
+\textbf{Data and backend:} FastAPI, H3, DuckDB, PostgreSQL, ETL, REST APIs\par
+\textbf{Infrastructure and security:} Entra ID (SSO), Docker, Caddy, Azure Container Apps, GitHub Actions, Linux\par
 \textbf{Languages:} Spanish (native) $\cdot$ English (intermediate)
 
 \end{document}
