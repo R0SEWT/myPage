@@ -6,7 +6,7 @@
 
 ## Summary
 
-Rody Vilchez is an Applied ML Engineer who designs machine learning systems for non-ideal conditions: incomplete data, ambiguous objectives, and institutional constraints. At CIP (CGIAR) he builds production multi-agent platforms, multilingual GraphRAG, and evaluation infrastructure, operates the IT unit's MCP servers, and co-organized the AI-griculture Challenge 2026 hackathon. He is first author of a RISE AI Summit 2026 progress paper on governing AI when work and policy disagree. Independently he studies measurement failure in urban ML: he is first author of a paper on crime prediction under reporting bias accepted at SIMBig 2026, and co-authored a multimodal architecture published in Springer CCIS.
+Rody Vilchez is an Applied ML Engineer who designs machine learning systems for non-ideal conditions: incomplete data, ambiguous objectives, and institutional constraints. At CIP (CGIAR) he builds production multi-agent platforms, multilingual GraphRAG, and evaluation infrastructure, operates the IT unit's MCP servers in production, and was part of the core organizing team of the AI-griculture Challenge 2026 hackathon, responsible for data and operations. He is first author of a RISE AI Summit 2026 progress paper on governing AI when work and policy disagree. Independently he studies measurement failure in urban ML: he is first author of a paper on crime prediction under reporting bias accepted at SIMBig 2026, and co-authored a multimodal architecture published in Springer CCIS.
 
 ## Core Expertise
 
@@ -15,6 +15,8 @@ Rody Vilchez is an Applied ML Engineer who designs machine learning systems for 
 - Evaluation (LLM-as-judge, deterministic regression, persona-driven simulation, robustness and uncertainty)
 - Urban ML (geospatial modeling, H3 panels, measurement and reporting bias, cross-city transfer)
 - Document intelligence (document AI, PDF parsing, OCR pipelines, layout analysis, structured metadata extraction)
+- Production operations (MCP servers with enterprise single sign-on, SLA reporting, security notices)
+- AI governance (procedural drift, citation-checked findings, human ownership of conflicts)
 
 ## Capabilities
 
@@ -23,11 +25,13 @@ Rody Vilchez is an Applied ML Engineer who designs machine learning systems for 
 - Builds document-intelligence layers for multilingual GraphRAG over noisy OCR and irregular layouts
 - Models latent risk from biased records, and tests when a system can be transferred between cities
 - Designs ML systems for resource-constrained deployment (rural health, limited infrastructure)
+- Builds and operates MCP servers in production with Entra ID single sign-on
+- Prepares benchmark datasets and participant environments for applied AI competitions
 - Contributes fixes and regression coverage to agent tooling and ML libraries
 
 ## Keywords
 
-Applied Machine Learning Engineer, agent systems engineer, multi-agent orchestration, RAG systems, GraphRAG, retrieval-augmented generation, LLM evaluation, LLM-as-judge, document intelligence, semantic search, vector search, OCR pipelines, PDF parsing, urban machine learning, geospatial ML, H3, measurement bias, ML systems engineer, applied AI, Lima Peru
+Applied Machine Learning Engineer, agent systems engineer, Model Context Protocol, MCP servers, AI governance, hackathon organization, benchmark datasets, multi-agent orchestration, RAG systems, GraphRAG, retrieval-augmented generation, LLM evaluation, LLM-as-judge, document intelligence, semantic search, vector search, OCR pipelines, PDF parsing, urban machine learning, geospatial ML, H3, measurement bias, ML systems engineer, applied AI, Lima Peru
 
 ## Links
 
