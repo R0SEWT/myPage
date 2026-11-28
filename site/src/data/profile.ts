@@ -24,6 +24,8 @@ export const CERTIFICATIONS = [
 ];
 
 export const ACTIVITIES = [
+  'AI-griculture Challenge 2026 — CIP, core organizing team (data & operations)',
+  'RISE AI Summit 2026 — progress paper, first author (Research Station)',
   'DataFest — BCP x ESAN, 2nd place (2025)',
   'SALA 2026 — Summit of AI in LatAm, full grant recipient',
   'Asociación KP — Volunteering, 95 hours (2022–2023)',
