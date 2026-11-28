@@ -10,8 +10,8 @@
 
 \cvheader{%
 Ingeniero de ML aplicado en la intersección de sistemas agénticos, retrieval y evaluación bajo datos imperfectos. En
-CIP--CGIAR construyo plataformas multiagente en producción, GraphRAG multilingüe e infraestructura de evaluación;
-en investigación, estudio fallos de medición en urban ML y soy coautor de una arquitectura multimodal publicada en Springer CCIS.
+CIP--CGIAR construyo plataformas multiagente en producción, GraphRAG multilingüe e infraestructura de evaluación,
+y opero los servidores MCP de la unidad de TI. En investigación, estudio fallos de medición en urban ML y soy coautor de una arquitectura multimodal publicada en Springer CCIS.
 }{}
 
 \cvsection{Experiencia}
@@ -27,6 +27,20 @@ en investigación, estudio fallos de medición en urban ML y soy coautor de una 
   \item \lead{GraphRAG multilingüe} Construí end-to-end la capa de document intelligence que alimenta un GraphRAG
   agrícola en cinco idiomas sobre corpus con OCR ruidoso y layouts irregulares: parsing, chunking, extracción estructurada
   de metadatos, embeddings y almacenamiento vectorial.
+  \item \lead{AI-griculture Challenge 2026} Formé parte del equipo organizador núcleo del hackathon de IA agrícola del
+  CIP, a cargo de datos y operaciones. Preparé el benchmark de imágenes del Track~1 (más de 6,400 fotos de campo, 325
+  conflictos de etiquetas resueltos, baselines CNN reproducibles) y lo publiqué con acceso controlado en Hugging Face.
+  Conduje la preselección ciega de equipos y aprovisioné entornos aislados en GitHub, Hugging Face y la nube para unos
+  70 participantes externos.
+  \item \lead{Servidores MCP} Construí y opero en producción los servidores MCP de la unidad de TI (concientización en
+  seguridad, LMS y monitoreo de disponibilidad), con inicio de sesión único de Entra ID, en contenedores sobre un VPS
+  autogestionado.
+  \item \lead{Recuperación del reporte de SLA} Cuando un componente del proveedor perdió soporte, reconstruí las
+  métricas de SLA desde el histórico de tickets y llevé el reemplazo a producción.
+  \item \lead{Seguridad} Durante una prueba de integración con Microsoft Graph detecté permisos mal configurados entre
+  organizaciones y redacté el aviso de seguridad que el Head of IT escaló.
+  \item \lead{Adopción de IA} Diseñé y codicté un workshop de Claude para 13 personas de TI (2 $\times$ 2 h), con
+  evaluación de conocimientos antes y después.
 \end{cvitems}
 
 \role{QA Trainee}{Visma LATAM}{Lima, Perú}{Dic 2024 -- Oct 2025}
@@ -38,8 +52,15 @@ en investigación, estudio fallos de medición en urban ML y soy coautor de una 
 \end{cvitems}
 
 \cvsection{Investigación y sistemas seleccionados}
+\project{Who Decides the Process? Governing AI When Work and Policy Disagree}{RISE AI Summit 2026 $\cdot$ primer autor}
+\begin{cvitems}
+  \item Piloto de campo en la unidad de TI del CIP: cómo gobernar la IA cuando la práctica observada, el procedimiento
+  escrito y la capacidad del proveedor no coinciden. El modelo propone, y un código determinista verifica cada hallazgo
+  contra su fuente y deriva cada conflicto a un responsable humano. Presentado como progress paper en la Research
+  Station (Santiago).
+\end{cvitems}
 
-\project{Infelix --- Riesgo delictivo latente bajo sesgo de medición}{Tesis UPC, 2025--2026 $\cdot$ \href{https://github.com/R0SEWT/Crime-Prediction-Learn-under-Reporting-Bias}{paper en SIMBig 2026}}
+\project{Infelix --- Riesgo delictivo latente bajo sesgo de medición}{Tesis UPC, 2025--2026 $\cdot$ \href{https://github.com/R0SEWT/Crime-Prediction-Learn-under-Reporting-Bias}{paper presentado en SIMBig 2026}}
 \begin{cvitems}
   \item \lead{Modelado del delito no denunciado} Construí un modelo bayesiano sobre encuestas de victimización y un panel
   H3 de 11 fuentes geoespaciales (Sentinel-2, VIIRS, OSM, WorldPop y Street View) para estimar riesgo delictivo en 43
@@ -50,7 +71,7 @@ en investigación, estudio fallos de medición en urban ML y soy coautor de una 
   la arquitectura, determina cuándo un sistema puede evaluarse y transferirse.
 \end{cvitems}
 
-\project{Multimodal Sign Language Model}{Springer CCIS 2895, 2026}
+\project{Multimodal Sign Language Model}{Springer CCIS 2895, 2026 $\cdot$ presentado en SIMBig 2025 y WAIMLAP 2025}
 \begin{cvitems}
   \item Coautor de una arquitectura multimodal publicada, sin glosas, que usa queries latentes y cross-attention para proyectar
   keypoints 2D al espacio de embeddings de un modelo de lenguaje preentrenado, evaluada en corpus peruanos y
@@ -81,9 +102,10 @@ en investigación, estudio fallos de medición en urban ML y soy coautor de una 
 Segundo puesto, DataFest BCP $\times$ ESAN 2025 $\cdot$ Beca completa SALA 2026
 
 \cvsection{Foco técnico}
-\textbf{Retrieval y agentes:} LlamaIndex, Qdrant, Copilot Studio, Power Automate, orquestación multiagente\par
+\textbf{Retrieval y agentes:} LlamaIndex, Qdrant, Copilot Studio, Power Automate, MCP, orquestación multiagente\par
 \textbf{Evaluación e investigación:} Python, PyTorch, scikit-learn, LLM-as-judge, diseño experimental, robustez e incertidumbre\par
-\textbf{Datos y backend:} FastAPI, H3, DuckDB, PostgreSQL, ETL, APIs REST, Docker, GitHub Actions, Linux\par
+\textbf{Datos y backend:} FastAPI, H3, DuckDB, PostgreSQL, ETL, APIs REST\par
+\textbf{Infraestructura y seguridad:} Entra ID (SSO), Docker, Caddy, Azure Container Apps, GitHub Actions, Linux\par
 \textbf{Idiomas:} Español (nativo) $\cdot$ Inglés (intermedio)
 
 \end{document}
