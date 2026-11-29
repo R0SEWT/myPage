@@ -372,8 +372,8 @@ export const career: CareerRow[] = [
     },
     org: 'CIP · CGIAR',
     desc: {
-      es: 'Desde oct 2025, primero como AI Intern, construyo sistemas institucionales de IA multilingüe que integran recuperación de conocimiento, flujos de agentes y evaluación basada en evidencia.',
-      en: 'Since Oct 2025, first as an AI Intern, building multilingual institutional AI systems across knowledge retrieval, agent workflows and evidence-grounded evaluation.',
+      es: 'Desde oct 2025, primero como AI Intern, construyo sistemas institucionales de IA multilingüe que integran recuperación de conocimiento, flujos de agentes y evaluación basada en evidencia. Opero en producción los servidores MCP de la unidad de TI y formé parte del equipo organizador núcleo del AI-griculture Challenge 2026, a cargo de datos y operaciones.',
+      en: 'Since Oct 2025, first as an AI Intern, I build multilingual institutional AI systems across knowledge retrieval, agent workflows and evidence-grounded evaluation. I also operate the IT unit\'s MCP servers in production, and was part of the core organizing team of the AI-griculture Challenge 2026, responsible for data and operations.',
     },
   },
   {
