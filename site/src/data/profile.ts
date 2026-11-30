@@ -15,6 +15,7 @@ export const PROFILE = {
 export const EDUCATION = 'B.Sc. Computer Science, UPC — expected 2026-2';
 
 export const CERTIFICATIONS = [
+  'Claude Certified Architect – Professional — Anthropic (Nov 2026 to Nov 2027)',
   'Developing Solutions for Microsoft Azure (AZ-204T00) — WTC (2026)',
   'GitHub Foundations (GH-900T00) — WTC (2026)',
   'AI Engineer for Data Scientists — DataCamp (2025)',
