@@ -6,6 +6,23 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# Case studies retired from the portfolio (#88). Old links go to the public
+# repo where there is one; ArbitrIA was for a private client, so it goes home.
+[[redirects]]
+  from   = "/projects/lumi"
+  to     = "https://github.com/R0SEWT/dermatomicos-Bago"
+  status = 301
+
+[[redirects]]
+  from   = "/projects/gallstone-risk"
+  to     = "https://github.com/R0SEWT/gallstone-risk-rural-peru-ml"
+  status = 301
+
+[[redirects]]
+  from   = "/projects/arbitria"
+  to     = "/"
+  status = 301
+
 [[headers]]
   for = "/assets/*"
   [headers.values]
