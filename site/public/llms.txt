@@ -102,23 +102,6 @@ Demo: https://wachi.rosewt.dev/
 
 Rody Vilchez built a pedestrian router for Lima. Next to the shortest route it offers a calmer one that passes fewer registered robberies and thefts within 150 m; the calmer route is offered only when it cuts that exposure by at least 20%, with a detour of at most +15% distance or +5 minutes.
 
-## System — ArbitrIA
-
-Full name: ArbitrIA — Legal Retrieval System for Peruvian Arbitration
-Stack: LlamaIndex, FastAPI, PostgreSQL, Docker
-Status: Restricted / Proprietary
-
-Rody Vilchez designed a retrieval system for Peruvian arbitration documents. Finer chunking improved local precision but hurt global retrieval; the trade-off was measured and solved with dual document-level and chunk-level indexing. Includes robust PDF parsing for heterogeneous documents with multi-column layouts, embedded tables, and inconsistent headers.
-
-## System — Gallstone Risk
-
-Full name: Gallstone Risk — ML Screening under Observability Constraints
-Stack: XGBoost, SHAP, Optuna, FastAPI
-Demo: https://gallstone.rosewt.dev/
-GitHub: https://github.com/R0SEWT/gallstone-risk-rural-peru-ml
-
-Rody Vilchez reframed gallstone prediction as a decision system under observability constraints, removing dependence on clinical variables unavailable in rural field settings. Performance degradation was measured rather than assumed as clinical features were removed, with a human-in-the-loop SHAP inspection interface.
-
 ## System — Potato-ACHIS
 
 Full name: Potato-ACHIS — Multi-Source Domain Adaptation for Andean Potato Disease Classification
@@ -126,14 +109,6 @@ Stack: PyTorch, timm, Hydra, uv
 GitHub: https://github.com/R0SEWT/potato-achis
 
 Rody Vilchez trains on public plant-disease datasets while targeting Andean field conditions, combining MDFAN multi-source domain adaptation, highland-specific augmentations, and open-set out-of-distribution rejection.
-
-## System — Lumi
-
-Full name: Lumi — Caregiver Copilot with Deterministic Safety Boundaries
-Stack: FastAPI, Azure OpenAI, Docker, Azure App Service
-GitHub: https://github.com/R0SEWT/dermatomicos-Bago
-
-Rody Vilchez built a caregiver copilot in which LLM output is never trusted directly: deterministic medical-safety rules gate every proposal before it reaches the caregiver.
 
 ## System — GENO-MAP
 

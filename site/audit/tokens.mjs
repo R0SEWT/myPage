@@ -12,7 +12,7 @@ for (const url of ['http://localhost:4322', 'http://localhost:4321']) {
   const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
   await p.goto(url + '/'); await p.waitForTimeout(800); const deck = { f: new Set(), c: new Set() };
   for (let s = 1; s <= 6; s++) { await p.evaluate(i => document.querySelector(`[data-go="${i}"]`).click(), s); await p.waitForTimeout(500); const g = await grab(p); g.f.forEach(x => deck.f.add(x)); g.c.forEach(x => deck.c.add(x)); }
-  await p.goto(url + '/projects/lumi/'); await p.waitForTimeout(500); const doc = await grab(p);
+  await p.goto(url + '/projects/potato-achis/'); await p.waitForTimeout(500); const doc = await grab(p);
   const offF = doc.f.filter(x => !deck.f.has(x)), offC = doc.c.filter(x => !deck.c.has(x));
   console.log(url.endsWith('4322') ? 'before' : 'after ', `fonts J=${J(doc.f, [...deck.f]).toFixed(2)} off-system: [${offF}]  colours J=${J(doc.c, [...deck.c]).toFixed(2)} off-system: ${offC.length}/${doc.c.length}`);
 }
