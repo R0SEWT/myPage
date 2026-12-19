@@ -180,7 +180,39 @@ Support references use one of these prefixes:
     wording (H3 surfaces, temporal decay, six time bands), which Wachi v2 dropped on
     2026-10-17 — see `rv-nbt`.
 
+### sys-curva-001
+- `surface`: `web`
+- `publicable`: `yes`
+- `claim`: Built Curva, a live system that forecasts electricity demand for the three operating areas of Peru's national grid (SEIN) every 30 minutes, 1 h and 24 h ahead with prediction intervals, and shows its own error next to every number. Bronze/silver/gold data layers with provenance, a shared Python package with about 400 tests, a FastAPI backend and a framework-free web app; the API runs on Azure Container Apps scaled to zero (about USD 0.08 in its first month) and every live forecast is logged before its actual exists.
+- `supports`:
+  - `repo`: `https://github.com/R0SEWT/curva`
+  - `public_url`: `https://curva.rosewt.dev`
+  - _Note._ The cost figure and the cold start (about 30 s) are in the repo's
+    `despliegue/README.md`; the live log and its labels in `experimentos/en_vivo/`.
+    Started as a course project at UPC (term 2026-2).
+
 ## Research
+
+### res-curva-001
+- `surface`: `web`
+- `publicable`: `yes`
+- `claim`: In Curva, one forecasting method was tested three times in harder settings (Tetouan, Ceuta, then Peru's grid under the 2026 El Niño), with seven hypotheses about 2026 written before any model was evaluated on it. On the 2026 out-of-distribution test, a Random Forest chosen on 2025 alone cut the error of the best naive reference by 52 / 58 / 29 % at 1 h and 34 / 42 / 12 % at 24 h (North / Centre / South), and its 90 % range covered 89.6–91.8 % of the test at 24 h.
+- `supports`:
+  - `repo`: `https://github.com/R0SEWT/curva`
+  - `public_url`: `https://github.com/R0SEWT/curva/blob/main/paper/short-paper.pdf`
+  - _Note._ Figures from notebook `03_sein_prueba_2026` and `docs/app-hcd.md`
+    (iteration 4). The short paper is a co-authored course paper in IEEE format, in
+    Spanish, not peer-reviewed: cite it as such and do not name it as a publication.
+
+### res-curva-002
+- `surface`: `web`
+- `publicable`: `yes`
+- `claim`: Curva reports what did not hold: three of the seven pre-registered hypotheses failed; weather and El Niño indices changed the 24 h error by at most 1.7 %; stronger naive references beat the model in two of three Tetouan zones and in all five Ceuta summers; and after the test, from 23 Oct to 12 Nov 2026, the 80 % range covered only 73–74 %, which the live app states.
+- `supports`:
+  - `repo`: `https://github.com/R0SEWT/curva`
+  - `public_url`: `https://github.com/R0SEWT/curva/blob/main/paper/short-paper.pdf`
+  - _Note._ Coverage after the test is in `docs/app-hcd.md` (iteration 8); the
+    reanalysis with stronger references in `docs/protocolo-reanalisis-tb1.md`.
 
 ### res-rise-001
 - `surface`: `both`
