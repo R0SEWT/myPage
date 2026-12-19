@@ -15,7 +15,7 @@ El sitio son dos cosas distintas bajo el mismo build.
 un fundido; detrás corre un campo de partículas en WebGL crudo — sin three.js —
 y una estela de puntero sobre canvas 2D. Todo el copy está en `src/data/deck.ts`.
 
-**Las cuatro fichas de proyecto** (`/projects/*`) son documentos normales, con su
+**Las fichas de proyecto** (`/projects/*`) son documentos normales, con su
 propio layout y su propio sistema visual.
 
 El **bilingüe** no re-renderiza: las dos versiones de cada string van al DOM y

@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 const URL = process.env.URL || 'http://localhost:4321';
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args:['--use-gl=swiftshader'] });
-for (const [vp,o] of [['desk',{viewport:{width:1440,height:900}}],['mob',{viewport:{width:390,height:844},isMobile:true,hasTouch:true}]]) for (const path of ['/','/projects/lumi/']) {
+for (const [vp,o] of [['desk',{viewport:{width:1440,height:900}}],['mob',{viewport:{width:390,height:844},isMobile:true,hasTouch:true}]]) for (const path of ['/','/projects/potato-achis/']) {
   const ctx = await b.newContext(o); const p = await ctx.newPage(); const reqs = [];
   p.on('requestfinished', async r => { const s = await r.sizes().catch(()=>null); reqs.push({ url: r.url().replace(URL,''), type: r.resourceType(), bytes: s ? s.responseBodySize : 0 }); });
   await p.goto(URL + path, { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);
