@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Imitator — Modelo multimodal sin glosas · Rody Vilchez</title>
+  <meta name="description" content="Imitator: arquitectura multimodal sin glosas para lengua de señas. Springer CCIS 2895 (DOI 10.1007/978-3-032-20322-9_23) y charla oral en WAIMLAp 2026." />
+  <meta name="author" content="Rody Vilchez" />
+  <meta name="theme-color" content="#050707" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050707'/%3E%3Cpath d='M26 14h12v10h10v16H38v10H26V40H16V24h10z' fill='none' stroke='%233be0a6' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%233be0a6'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Rody Vilchez" />
+  <meta property="og:title" content="Imitator — Modelo multimodal sin glosas · Rody Vilchez" />
+  <meta property="og:description" content="Visualización interactiva del clip 1660 (keypoints 2D reales) → ST-GCN → RoPE → 20 Queries Cross-Attn → tokens Gemma. Springer CCIS 2895 y WAIMLAp 2026." />
+  <meta property="og:image" content="https://rosewt.dev/assets/og/og-imitator.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://rosewt.dev/assets/og/og-imitator.png" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "Multimodal Sign Language Model",
+      "sameAs": "https://doi.org/10.1007/978-3-032-20322-9_23",
+      "author": [
+        { "@type": "Person", "name": "Christian Velasquez Borasino" },
+        { "@type": "Person", "name": "Giorgio Mancusi Barreda" },
+        { "@type": "Person", "name": "Rody Vilchez Marin" }
+      ],
+      "isPartOf": {
+        "@type": "Book",
+        "name": "Information Management and Big Data — Springer CCIS 2895"
+      },
+      "datePublished": "2026"
+    }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+  <script>try{if(localStorage.getItem('ve-lang')==='en'){document.documentElement.setAttribute('data-lang','en');document.documentElement.lang='en';}}catch(e){}</script>
+</head>
+<body>
+  <div class="aurora-layer aurora-layer--research" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <a href="#main" class="skip-link"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="header-back header-back--show" href="../research/">← /research</a>
+      <a class="brand" href="../">
+        <img class="brand-mark" src="../assets/chakana.svg" alt="" width="15" height="15" aria-hidden="true" />
+        <span>R.VILCHEZ</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="../"><span data-l="es">Inicio</span><span data-l="en">Home</span></a></li>
+          <li><a href="../research/" aria-current="page"><span data-l="es">Investigación</span><span data-l="en">Research</span></a></li>
+          <li><a href="../work/"><span data-l="es">Trabajo</span><span data-l="en">Work</span></a></li>
+        </ul>
+      </nav>
+      <div class="header-utils">
+        <button type="button" class="util-link" data-cv-demo>CV ↓</button>
+        <a class="util-link" href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">vCard</a>
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn" data-set-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-btn" popovertarget="mobile-menu" popovertargetaction="toggle" aria-controls="mobile-menu" aria-label="Abrir menú">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="2.5" y1="5" x2="15.5" y2="5"></line>
+            <line x1="2.5" y1="9" x2="15.5" y2="9"></line>
+            <line x1="2.5" y1="13" x2="15.5" y2="13"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-menu" class="mobile-menu" popover="auto" aria-label="Menú móvil">
+    <ul>
+      <li><a href="../"><span data-l="es">Inicio</span><span data-l="en">Home</span><span>→</span></a></li>
+      <li><a href="../research/"><span data-l="es">Investigación</span><span data-l="en">Research</span><span>→</span></a></li>
+      <li><a href="../work/"><span data-l="es">Trabajo</span><span data-l="en">Work</span><span>→</span></a></li>
+      <li class="menu-divider" aria-hidden="true"></li>
+      <li><a href="./" aria-current="page">Imitator <span>·</span></a></li>
+      <li><a href="../infelix/">Infelix <span>→</span></a></li>
+      <li class="menu-divider" aria-hidden="true"></li>
+      <li><button type="button" class="menu-action" data-cv-demo><span data-l="es">Descargar CV (ES)</span><span data-l="en">Download CV (EN)</span><span>↓</span></button></li>
+      <li><a href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard"><span data-l="es">Guardar contacto (.vcf)</span><span data-l="en">Save contact (.vcf)</span><span>+</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="page">
+    <div class="crumb-row">
+      <a class="crumb-back" href="../research/">← /research</a>
+      <span class="badge badge--green badge--wrap">
+        <span class="badge-dot badge-dot--green" aria-hidden="true"></span>
+        <span data-l="es">PUBLICADO · Springer CCIS 2895 · 2026</span>
+        <span data-l="en">PUBLISHED · Springer CCIS 2895 · 2026</span>
+      </span>
+      <span class="badge badge--blue badge--wrap">
+        <span data-l="es">ORAL · WAIMLAp 2026</span>
+        <span data-l="en">ORAL · WAIMLAp 2026</span>
+      </span>
+    </div>
+
+    <h1 class="detail-title">
+      <span data-l="es">Imitator — Modelo multimodal sin glosas para lengua de señas</span>
+      <span data-l="en">Imitator — Gloss-Free Multimodal Model for Sign Language</span>
+    </h1>
+
+    <!-- Interactive real-data clip 1660 stage -->
+    <section class="imitator-stage-card" aria-label="Visualización interactiva de Imitator clip 1660">
+      <div class="stage-grid">
+        <div class="signer-pane">
+          <canvas id="signer-canvas" role="img" aria-label="Animación de los 111 keypoints 2D reales del clip 1660 para la seña hambriento"></canvas>
+          <div class="signer-hud">
+            <div>Keypoints 2D (RTMPose WholeBody)</div>
+            <div><span data-l="es">Seña:</span><span data-l="en">Sign:</span> <strong>"hambriento"</strong></div>
+          </div>
+          <div class="signer-hud-bottom">
+            clip_keypoints.npz (111 pts) · <span id="im-frame">frame 059/122</span>
+          </div>
+        </div>
+
+        <div class="pipeline-pane">
+          <div class="eyebrow"><span data-l="es">Flujo de inferencia</span><span data-l="en">Inference pipeline</span></div>
+
+          <div class="pipe-row">
+            <div class="pipe-box" data-pipe="clip">Clip<br /><span class="pipe-sub">1660</span></div>
+            <span class="pipe-sep" aria-hidden="true">→</span>
+            <div class="pipe-box" data-pipe="stgcn">ST-GCN<br /><span class="pipe-sub" style="color: var(--dim-3); font-size: 0.64rem;">+ pooling</span></div>
+            <span class="pipe-sep" aria-hidden="true">→</span>
+            <div class="pipe-box" data-pipe="rope">RoPE<br /><span class="pipe-sub">Transformer</span></div>
+            <span class="pipe-sep" aria-hidden="true">→</span>
+            <div class="pipe-box" data-pipe="q">20 Queries<br /><span class="pipe-sub">Cross-Attn</span></div>
+            <span class="pipe-sep" aria-hidden="true">→</span>
+            <div class="pipe-box pipe-box--word" data-pipe="word">"hambriento"</div>
+          </div>
+
+          <div class="tokens-readout" data-pipe="tokens">
+            <div class="tokens-label">
+              <span data-l="es">Subtokens Gemma reales (teacher-forced)</span>
+              <span data-l="en">Real Gemma subtokens (teacher-forced)</span>
+            </div>
+            <div class="tokens-chips">
+              <div class="tok-chip"><b>&lt;bos&gt;</b><span>236754</span></div>
+              <div class="tok-chip"><b>ham</b><span>1525</span></div>
+              <div class="tok-chip"><b>brien</b><span>604</span></div>
+              <div class="tok-chip"><b>to</b><span>14246</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage-controls">
+        <div class="scrubber-row">
+          <button type="button" class="play-btn" id="im-play" aria-pressed="false">❚❚ Pausa</button>
+          <input id="im-scrubber" class="scrubber" type="range" min="0" max="1000" value="480" aria-label="Progreso de la animación de Imitator" />
+        </div>
+        <div class="stages-meta-row">
+          <div class="stage-tabs" role="group" aria-label="Etapas del pipeline">
+            <button type="button" class="stage-tab" data-stage="sign" aria-pressed="false">[ 01 <span data-l="es">Seña</span><span data-l="en">Sign</span> ]</button>
+            <button type="button" class="stage-tab" data-stage="arch" aria-pressed="true">[ 02 <span data-l="es">Arquitectura</span><span data-l="en">Architecture</span> ]</button>
+            <button type="button" class="stage-tab" data-stage="tokens" aria-pressed="false">[ 03 Subtokens ]</button>
+            <button type="button" class="stage-tab" data-stage="word" aria-pressed="false">[ 04 <span data-l="es">Palabra</span><span data-l="en">Word</span> ]</button>
+          </div>
+          <span class="honesty-note">
+            <span data-l="es">Clip real 1660 · salida teacher-forced (free-running exact: 7.4 %)</span>
+            <span data-l="en">Real clip 1660 · teacher-forced output (free-running exact: 7.4%)</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-grid">
+      <div class="prose-card">
+        <div>
+          <p class="eyebrow" style="margin-bottom: 10px;"><span data-l="es">Resumen</span><span data-l="en">Abstract</span></p>
+          <p>
+            <span data-l="es">Coautor de una arquitectura multimodal sin glosas que alinea secuencias de keypoints 2D (ST-GCN + Transformer temporal con RoPE) con el espacio de embeddings de un modelo de lenguaje preentrenado mediante 20 queries latentes y cross-attention, evaluada en corpus de lenguas de señas peruana y argentina.</span>
+            <span data-l="en">Co-authored a gloss-free multimodal architecture aligning 2D keypoint sequences (ST-GCN + temporal RoPE Transformer) with a pretrained language model’s embedding space using 20 latent queries and cross-attention, evaluated across Peruvian and Argentinian sign-language corpora.</span>
+          </p>
+        </div>
+
+        <div style="display: grid; gap: 10px;">
+          <p class="eyebrow"><span data-l="es">Dos hitos diferenciados</span><span data-l="en">Two distinct milestones</span></p>
+          <div class="pillar">
+            <span class="pillar-num"><span data-l="es">PUBLICADO · 2026</span><span data-l="en">PUBLISHED · 2026</span></span>
+            <h3>Multimodal Sign Language Model</h3>
+            <p>Christian Velasquez Borasino, Giorgio Mancusi Barreda, Rody Vilchez Marin · Springer CCIS 2895, cap. 23 · <span data-l="es">presentado en SIMBig 2025 y WAIMLAp 2025.</span><span data-l="en">presented at SIMBig 2025 and WAIMLAp 2025.</span></p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-num">WAIMLAp 2026 · <span data-l="es">CHARLA ORAL (FULL PAPER)</span><span data-l="en">ORAL TALK (FULL PAPER)</span></span>
+            <h3>A Discrete Token Interface for LLM-Assisted Sign Transcription: The Imitator Architecture</h3>
+            <p>C. Velasquez Borasino, G. Mancusi, R. Vilchez Marin · <span data-l="es">Viernes 20 nov 2026, 17:30 (GMT−5), Oral Session 10 (<em>Sign Language Technologies</em>), PUCP Lima. Actas Springer ACSAR (sujeto a aprobación final).</span><span data-l="en">Friday Nov 20 2026, 17:30 (GMT−5), Oral Session 10 (<em>Sign Language Technologies</em>), PUCP Lima. Springer ACSAR series (subject to final approval).</span></p>
+          </div>
+        </div>
+
+        <div class="inline-actions">
+          <a href="https://doi.org/10.1007/978-3-032-20322-9_23" target="_blank" rel="noopener noreferrer">DOI: 10.1007/978-3-032-20322-9_23 ↗</a>
+          <a href="https://github.com/nakato156/Imitator-E1" target="_blank" rel="noopener noreferrer"><span data-l="es">Repositorio</span><span data-l="en">Repository</span> ↗</a>
+          <a href="https://waimlap.org/program/" target="_blank" rel="noopener noreferrer"><span data-l="es">Programa WAIMLAp 2026</span><span data-l="en">WAIMLAp 2026 program</span> ↗</a>
+        </div>
+
+        <div class="bibtex-box">
+          <div class="bibtex-head">
+            <span class="eyebrow">BibTeX · Springer CCIS 2895</span>
+            <span class="copy-wrap">
+              <button type="button" class="btn btn--mono" style="min-block-size: 32px; padding: 4px 10px; font-size: 0.72rem;" command="--copy" commandfor="im-bibtex" aria-label="Copiar BibTeX de Imitator">
+                <span data-l="es">Copiar BibTeX</span><span data-l="en">Copy BibTeX</span>
+              </button>
+              <span class="copy-tip" role="status"></span>
+            </span>
+          </div>
+          <pre id="im-bibtex"><code>@incollection{velasquez2026imitator,
+  author    = {Velasquez Borasino, Christian and Mancusi Barreda, Giorgio and Vilchez Marin, Rody},
+  title     = {Multimodal Sign Language Model},
+  booktitle = {Information Management and Big Data (SIMBig 2025)},
+  series    = {Communications in Computer and Information Science},
+  volume    = {2895},
+  publisher = {Springer Nature Switzerland},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-20322-9_23}
+}</code></pre>
+        </div>
+      </div>
+
+      <aside class="side-stack">
+        <div class="venue-card">
+          <img src="../assets/imitator-ccis-2895.png" alt="Portada de las actas de SIMBig 2025, Springer CCIS volumen 2895" width="58" height="87" />
+          <div>
+            <h3>Springer CCIS 2895 · SIMBig 2025</h3>
+            <p><span data-l="es">Actas de conferencia · Cap. 23</span><span data-l="en">Conference proceedings · Ch. 23</span></p>
+          </div>
+        </div>
+
+        <nav class="related-card" aria-label="Obras relacionadas">
+          <a href="../infelix/"><span>What Survives (Infelix)</span><span aria-hidden="true">→</span></a>
+          <a href="../research/#who-decides"><span>Who Decides the Process?</span><span aria-hidden="true">→</span></a>
+          <a href="../research/"><span data-l="es">Todo en /research</span><span data-l="en">All in /research</span><span aria-hidden="true">→</span></a>
+        </nav>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Rody Vilchez · CIP–CGIAR · Lima, Perú (UTC−5)</span>
+      <div class="footer-links">
+        <a href="mailto:rody@rosewt.dev">rody@rosewt.dev</a>
+        <a href="https://github.com/R0SEWT" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/r0sewt/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <button type="button" data-cv-demo>CV ↓</button>
+        <a href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">.vcf</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-action-bar" role="region" aria-label="Acciones rápidas de contacto">
+    <button type="button" class="mab-btn mab-btn--email" data-copy-text="rody@rosewt.dev">rody@rosewt.dev</button>
+    <button type="button" class="mab-btn mab-btn--cv" data-cv-demo>CV ↓</button>
+    <a class="mab-btn mab-btn--vcf" href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard"><span data-l="es">Guardar .vcf</span><span data-l="en">Save .vcf</span></a>
+  </div>
+
+  <script src="../app.js" defer></script>
+  <script src="../imitator-player.js" defer></script>
+</body>
+</html>
