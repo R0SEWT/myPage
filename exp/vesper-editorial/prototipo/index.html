@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Rody Vilchez — Applied ML Engineer</title>
+  <meta name="description" content="Applied ML Engineer en CIP–CGIAR (Lima). Sistemas multiagente, evaluación, GraphRAG multilingüe, servidores MCP e investigación en ML urbano y multimodal." />
+  <meta name="author" content="Rody Vilchez" />
+  <meta name="theme-color" content="#050707" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050707'/%3E%3Cpath d='M26 14h12v10h10v16H38v10H26V40H16V24h10z' fill='none' stroke='%233be0a6' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%233be0a6'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Rody Vilchez" />
+  <meta property="og:title" content="Rody Vilchez — Applied ML Engineer" />
+  <meta property="og:description" content="Sistemas de IA para condiciones no ideales: multiagente en producción, evaluación, GraphRAG y ML urbano." />
+  <meta property="og:image" content="https://rosewt.dev/assets/og/og-home.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rody Vilchez — Applied ML Engineer" />
+  <meta name="twitter:description" content="Multiagente en producción, evaluación, GraphRAG y ML urbano · CIP–CGIAR, Lima." />
+  <meta name="twitter:image" content="https://rosewt.dev/assets/og/og-home.png" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://rosewt.dev",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Rody Vilchez",
+        "jobTitle": "Applied ML Engineer",
+        "email": "rody@rosewt.dev",
+        "url": "https://rosewt.dev",
+        "sameAs": [
+          "https://github.com/R0SEWT",
+          "https://www.linkedin.com/in/r0sewt/"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "International Potato Center (CIP-CGIAR)",
+          "url": "https://cipotato.org"
+        },
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Peruana de Ciencias Aplicadas (UPC)"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lima",
+          "addressCountry": "PE"
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <script>try{if(localStorage.getItem('ve-lang')==='en'){document.documentElement.setAttribute('data-lang','en');document.documentElement.lang='en';}}catch(e){}</script>
+</head>
+<body>
+  <div class="aurora-layer" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <a href="#main" class="skip-link"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Rody Vilchez — Inicio">
+        <img class="brand-mark" src="assets/chakana.svg" alt="" width="15" height="15" aria-hidden="true" />
+        <span>R.VILCHEZ</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegación principal" data-i18n-aria data-aria-es="Navegación principal" data-aria-en="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="./" aria-current="page"><span data-l="es">Inicio</span><span data-l="en">Home</span></a></li>
+          <li><a href="research/"><span data-l="es">Investigación</span><span data-l="en">Research</span></a></li>
+          <li><a href="work/"><span data-l="es">Trabajo</span><span data-l="en">Work</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-utils">
+        <button type="button" class="util-link" data-cv-demo>CV ↓</button>
+        <a class="util-link" href="rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">vCard</a>
+        <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-aria data-aria-es="Idioma" data-aria-en="Language">
+          <button type="button" class="lang-btn" data-set-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-btn" popovertarget="mobile-menu" popovertargetaction="toggle" aria-controls="mobile-menu" aria-label="Abrir menú" data-i18n-aria data-aria-es="Abrir menú" data-aria-en="Open menu">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="2.5" y1="5" x2="15.5" y2="5"></line>
+            <line x1="2.5" y1="9" x2="15.5" y2="9"></line>
+            <line x1="2.5" y1="13" x2="15.5" y2="13"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-menu" class="mobile-menu" popover="auto" aria-label="Menú móvil" data-i18n-aria data-aria-es="Menú móvil" data-aria-en="Mobile menu">
+    <ul>
+      <li><a href="./" aria-current="page"><span data-l="es">Inicio</span><span data-l="en">Home</span><span>·</span></a></li>
+      <li><a href="research/"><span data-l="es">Investigación</span><span data-l="en">Research</span><span>→</span></a></li>
+      <li><a href="work/"><span data-l="es">Trabajo</span><span data-l="en">Work</span><span>→</span></a></li>
+      <li class="menu-divider" aria-hidden="true"></li>
+      <li><a href="imitator/">Imitator <span>→</span></a></li>
+      <li><a href="infelix/">Infelix <span>→</span></a></li>
+      <li class="menu-divider" aria-hidden="true"></li>
+      <li><button type="button" class="menu-action" data-cv-demo><span data-l="es">Descargar CV (ES)</span><span data-l="en">Download CV (EN)</span><span>↓</span></button></li>
+      <li><a href="rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard"><span data-l="es">Guardar contacto (.vcf)</span><span data-l="en">Save contact (.vcf)</span><span>+</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="page page--home">
+    <section class="home-hero">
+      <div>
+        <div class="home-status">
+          <span class="badge badge--wrap">
+            <span class="badge-dot badge-dot--green" aria-hidden="true"></span>
+            <span data-l="es">Assistant – AI · CIP–CGIAR · Lima, Perú (UTC−5)</span>
+            <span data-l="en">Assistant – AI · CIP–CGIAR · Lima, Peru (UTC−5)</span>
+          </span>
+        </div>
+
+        <h1 class="home-name">Rody Vilchez</h1>
+        <p class="home-role">Applied ML Engineer</p>
+
+        <p class="home-lede">
+          <span data-l="es">Construyo sistemas de IA para datos incompletos, objetivos ambiguos y restricciones institucionales.</span>
+          <span data-l="en">I build AI systems for incomplete data, ambiguous objectives, and institutional constraints.</span>
+        </p>
+
+        <div class="home-brief">
+          <p>
+            <strong data-l="es">Hoy en CIP:</strong>
+            <strong data-l="en">Today at CIP:</strong>
+            <span data-l="es">plataforma multiagente en Teams, evaluación agéntica, GraphRAG en 5 idiomas y servidores MCP en producción.</span>
+            <span data-l="en">production multi-agent platform on Teams, agentic evaluation, five-language GraphRAG, and MCP servers.</span>
+          </p>
+          <p>
+            <strong data-l="es">Abierto a:</strong>
+            <strong data-l="en">Open to:</strong>
+            <span data-l="es">colaboraciones, posgrado, summer schools y fellowships.</span>
+            <span data-l="en">collaborations, graduate programs, summer schools, and fellowships.</span>
+          </p>
+        </div>
+
+        <div class="home-actions">
+          <button type="button" class="btn btn--primary btn--cv-hero" data-cv-demo>
+            <span data-l="es">Descargar CV ↓</span>
+            <span data-l="en">Download CV ↓</span>
+          </button>
+
+          <span class="copy-wrap">
+            <button type="button" class="btn btn--mono" command="--copy" commandfor="home-email" data-copy-text="rody@rosewt.dev" aria-label="Copiar correo rody@rosewt.dev" data-i18n-aria data-aria-es="Copiar correo rody@rosewt.dev" data-aria-en="Copy email rody@rosewt.dev">
+              <span id="home-email">rody@rosewt.dev</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <rect x="5" y="5" width="8.5" height="8.5" rx="1.6"></rect>
+                <path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"></path>
+              </svg>
+            </button>
+            <span class="copy-tip" role="status"></span>
+          </span>
+
+          <a class="btn js-vcf-cta" href="rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">
+            <span data-l="es">Guardar contacto (.vcf)</span>
+            <span data-l="en">Save contact (.vcf)</span>
+          </a>
+        </div>
+
+        <!-- Mobile post-QR directory (matches mockup 02 left phone) -->
+        <nav class="mobile-quick-links" aria-label="Accesos rápidos" data-i18n-aria data-aria-es="Accesos rápidos" data-aria-en="Quick links">
+          <a href="research/">
+            <span><strong data-l="es">Investigación</strong><strong data-l="en">Research</strong> · 3 papers · SALA 2026</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="work/">
+            <span><strong data-l="es">Trabajo</strong><strong data-l="en">Work</strong> · CIP, Wachi, Potato-ACHIS, Visma</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="imitator/">
+            <span><strong>Imitator</strong> · CCIS 2895 · WAIMLAp 2026</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="infelix/">
+            <span><strong>Infelix</strong> · SIMBig 2026 · <span data-l="es">1.er autor</span><span data-l="en">first author</span></span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </nav>
+      </div>
+
+      <aside class="doors-panel" aria-label="Puertas del sitio" data-i18n-aria data-aria-es="Puertas del sitio" data-aria-en="Site doors">
+        <div class="doors-visual" aria-hidden="true">
+          <svg viewBox="0 0 460 184" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g stroke="rgba(160,185,180,0.22)" stroke-width="1">
+              <line x1="56" y1="126" x2="118" y2="80" />
+              <line x1="118" y1="80" x2="196" y2="112" />
+              <line x1="118" y1="80" x2="178" y2="48" />
+              <line x1="178" y1="48" x2="256" y2="92" />
+              <line x1="196" y1="112" x2="256" y2="92" />
+              <line x1="196" y1="112" x2="288" y2="138" />
+              <line x1="256" y1="92" x2="338" y2="54" />
+              <line x1="256" y1="92" x2="364" y2="118" />
+              <line x1="288" y1="138" x2="364" y2="118" />
+              <line x1="338" y1="54" x2="408" y2="88" />
+              <line x1="364" y1="118" x2="408" y2="88" />
+            </g>
+            <g stroke="rgba(59,224,166,0.45)" stroke-width="1.2">
+              <line x1="118" y1="80" x2="196" y2="112" />
+              <line x1="196" y1="112" x2="256" y2="92" />
+            </g>
+            <g stroke="rgba(139,123,255,0.48)" stroke-width="1.2">
+              <line x1="256" y1="92" x2="338" y2="54" />
+              <line x1="338" y1="54" x2="408" y2="88" />
+            </g>
+            <circle cx="56" cy="126" r="3" fill="#3be0a6" fill-opacity="0.7" />
+            <circle cx="118" cy="80" r="4.5" fill="#3be0a6" />
+            <circle cx="118" cy="80" r="10" fill="#3be0a6" fill-opacity="0.14" />
+            <circle cx="178" cy="48" r="2.8" fill="#edefee" fill-opacity="0.55" />
+            <circle cx="196" cy="112" r="3.5" fill="#3be0a6" fill-opacity="0.9" />
+            <circle cx="256" cy="92" r="4.5" fill="#9d90ff" />
+            <circle cx="256" cy="92" r="10" fill="#8b7bff" fill-opacity="0.16" />
+            <circle cx="288" cy="138" r="2.8" fill="#6b98ff" fill-opacity="0.8" />
+            <circle cx="338" cy="54" r="3.8" fill="#b0a5ff" />
+            <circle cx="364" cy="118" r="3.2" fill="#86adff" />
+            <circle cx="408" cy="88" r="3.5" fill="#3be0a6" fill-opacity="0.85" />
+          </svg>
+          <span class="doors-visual-caption">
+            <span data-l="es">Dos puertas · una identidad</span>
+            <span data-l="en">Two doors · one identity</span>
+          </span>
+        </div>
+
+        <div class="doors-stack">
+          <a class="door-card" href="research/">
+            <div class="door-path"><span>/research</span><span class="arrow" aria-hidden="true">→</span></div>
+            <p class="door-desc">
+              <span data-l="es">3 papers · WAIMLAp 2026 · SIMBig 2026 · RISE 2026 · SALA 2026 · AI-griculture Challenge · DataFest</span>
+              <span data-l="en">3 papers · WAIMLAp 2026 · SIMBig 2026 · RISE 2026 · SALA 2026 · AI-griculture Challenge · DataFest</span>
+            </p>
+          </a>
+          <a class="door-card" href="work/">
+            <div class="door-path"><span>/work</span><span class="arrow" aria-hidden="true">→</span></div>
+            <p class="door-desc">
+              <span data-l="es">Sistemas CIP (multiagente, evaluación, GraphRAG, MCP) · Wachi · Potato-ACHIS · Visma LATAM</span>
+              <span data-l="en">CIP systems (multi-agent, evaluation, GraphRAG, MCP) · Wachi · Potato-ACHIS · Visma LATAM</span>
+            </p>
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="home-featured-wrap" aria-labelledby="featured-heading">
+      <div class="section-rule">
+        <span class="dot" aria-hidden="true"></span>
+        <h2 id="featured-heading" class="eyebrow">
+          <span data-l="es">Destacados</span>
+          <span data-l="en">Selected work</span>
+        </h2>
+      </div>
+
+      <div class="featured-grid">
+        <a class="feat-card" href="work/#cip">
+          <span class="badge badge--green">PROD</span>
+          <h3 class="feat-title">CIP</h3>
+          <p class="feat-sub">
+            <span data-l="es">Multiagente, evaluación, GraphRAG &amp; MCP</span>
+            <span data-l="en">Multi-agent, evaluation, GraphRAG &amp; MCP</span>
+          </p>
+          <span class="feat-route">/work#cip <span aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="feat-card" href="imitator/">
+          <span class="badge badge--green"><span data-l="es">PUBLICADO</span><span data-l="en">PUBLISHED</span></span>
+          <h3 class="feat-title">Imitator</h3>
+          <p class="feat-sub">
+            <span data-l="es">Springer CCIS 2895 · Oral WAIMLAp 2026</span>
+            <span data-l="en">Springer CCIS 2895 · WAIMLAp 2026 oral</span>
+          </p>
+          <span class="feat-route">/imitator <span aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="feat-card" href="infelix/">
+          <span class="badge badge--violet"><span data-l="es">PRESENTADO</span><span data-l="en">PRESENTED</span></span>
+          <h3 class="feat-title">What Survives (Infelix)</h3>
+          <p class="feat-sub">
+            <span data-l="es">SIMBig 2026 · 1.er autor · tesis UPC</span>
+            <span data-l="en">SIMBig 2026 · first author · UPC thesis</span>
+          </p>
+          <span class="feat-route">/infelix <span aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="feat-card" href="work/#wachi">
+          <span class="badge badge--blue">DEMO</span>
+          <h3 class="feat-title">Wachi</h3>
+          <p class="feat-sub">
+            <span data-l="es">Ruteo peatonal sensible al riesgo</span>
+            <span data-l="en">Risk-aware pedestrian routing</span>
+          </p>
+          <span class="feat-route">/work#wachi <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Rody Vilchez · CIP–CGIAR · Lima, Perú (UTC−5)</span>
+      <div class="footer-links">
+        <a href="mailto:rody@rosewt.dev">rody@rosewt.dev</a>
+        <a href="https://github.com/R0SEWT" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/r0sewt/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <button type="button" data-cv-demo>CV ↓</button>
+        <a href="rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">.vcf</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-action-bar" role="region" aria-label="Acciones rápidas de contacto" data-i18n-aria data-aria-es="Acciones rápidas de contacto" data-aria-en="Quick contact actions">
+    <button type="button" class="mab-btn mab-btn--email" data-copy-text="rody@rosewt.dev" aria-label="Copiar rody@rosewt.dev">rody@rosewt.dev</button>
+    <button type="button" class="mab-btn mab-btn--cv" data-cv-demo>CV ↓</button>
+    <a class="mab-btn mab-btn--vcf" href="rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">
+      <span data-l="es">Guardar .vcf</span>
+      <span data-l="en">Save .vcf</span>
+    </a>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

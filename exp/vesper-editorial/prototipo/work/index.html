@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Trabajo e ingeniería — Rody Vilchez</title>
+  <meta name="description" content="Sistemas en producción en CIP–CGIAR (multiagente, evaluación, GraphRAG, MCP), Wachi, Potato-ACHIS y Visma LATAM." />
+  <meta name="author" content="Rody Vilchez" />
+  <meta name="theme-color" content="#050707" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050707'/%3E%3Cpath d='M26 14h12v10h10v16H38v10H26V40H16V24h10z' fill='none' stroke='%233be0a6' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%233be0a6'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rody Vilchez" />
+  <meta property="og:title" content="Sistemas en producción e ingeniería aplicada — Rody Vilchez" />
+  <meta property="og:description" content="Arquitectura, evaluación y operación real bajo restricciones institucionales: CIP–CGIAR, Wachi, Potato-ACHIS y Visma LATAM." />
+  <meta property="og:image" content="https://rosewt.dev/assets/og/og-work.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://rosewt.dev/assets/og/og-work.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script>try{if(localStorage.getItem('ve-lang')==='en'){document.documentElement.setAttribute('data-lang','en');document.documentElement.lang='en';}}catch(e){}</script>
+</head>
+<body>
+  <div class="aurora-layer" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <a href="#main" class="skip-link"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../">
+        <img class="brand-mark" src="../assets/chakana.svg" alt="" width="15" height="15" aria-hidden="true" />
+        <span>R.VILCHEZ</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="../"><span data-l="es">Inicio</span><span data-l="en">Home</span></a></li>
+          <li><a href="../research/"><span data-l="es">Investigación</span><span data-l="en">Research</span></a></li>
+          <li><a href="./" aria-current="page"><span data-l="es">Trabajo</span><span data-l="en">Work</span></a></li>
+        </ul>
+      </nav>
+      <div class="header-utils">
+        <button type="button" class="util-link" data-cv-demo>CV ↓</button>
+        <a class="util-link" href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">vCard</a>
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn" data-set-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-btn" popovertarget="mobile-menu" popovertargetaction="toggle" aria-controls="mobile-menu" aria-label="Abrir menú">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="2.5" y1="5" x2="15.5" y2="5"></line>
+            <line x1="2.5" y1="9" x2="15.5" y2="9"></line>
+            <line x1="2.5" y1="13" x2="15.5" y2="13"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-menu" class="mobile-menu" popover="auto" aria-label="Menú móvil">
+    <ul>
+      <li><a href="../"><span data-l="es">Inicio</span><span data-l="en">Home</span><span>→</span></a></li>
+      <li><a href="../research/"><span data-l="es">Investigación</span><span data-l="en">Research</span><span>→</span></a></li>
+      <li><a href="./" aria-current="page"><span data-l="es">Trabajo</span><span data-l="en">Work</span><span>·</span></a></li>
+      <li class="menu-divider" aria-hidden="true"></li>
+      <li><a href="../imitator/">Imitator <span>→</span></a></li>
+      <li><a href="../infelix/">Infelix <span>→</span></a></li>
+      <li class="menu-divider" aria-hidden="true"></li>
+      <li><button type="button" class="menu-action" data-cv-demo><span data-l="es">Descargar CV (ES)</span><span data-l="en">Download CV (EN)</span><span>↓</span></button></li>
+      <li><a href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard"><span data-l="es">Guardar contacto (.vcf)</span><span data-l="en">Save contact (.vcf)</span><span>+</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="page-head">
+      <p class="eyebrow">02 / <span data-l="es">TRABAJO E INGENIERÍA</span><span data-l="en">WORK &amp; ENGINEERING</span></p>
+      <h1 class="page-title">
+        <span data-l="es">Sistemas en producción e ingeniería aplicada</span>
+        <span data-l="en">Production systems and applied engineering</span>
+      </h1>
+      <p class="page-lede">
+        <span data-l="es">Arquitectura, evaluación y operación real bajo restricciones institucionales.</span>
+        <span data-l="en">Architecture, evaluation, and real-world operation under institutional constraints.</span>
+      </p>
+    </header>
+
+    <!-- CIP-CGIAR main production block -->
+    <section class="cip-card" id="cip" aria-labelledby="cip-heading">
+      <div class="cip-head">
+        <div>
+          <div class="cip-title-row">
+            <h2 id="cip-heading" class="cip-title">CIP–CGIAR (Oct 2025 – <span data-l="es">Presente</span><span data-l="en">Present</span>)</h2>
+            <span class="badge badge--green">
+              <span class="badge-dot badge-dot--green" aria-hidden="true"></span>
+              PROD
+            </span>
+          </div>
+          <p class="cip-meta">
+            Assistant – Artificial Intelligence (Oct 2026 – <span data-l="es">Presente</span><span data-l="en">Present</span>) · AI Intern (Oct 2025 – Oct 2026) · Lima, Perú
+          </p>
+        </div>
+        <a class="btn btn--soft-green" href="../research/#who-decides">
+          <span data-l="es">Investigación relacionada (RISE) →</span>
+          <span data-l="en">Related research (RISE) →</span>
+        </a>
+      </div>
+
+      <div class="pillar-grid">
+        <article class="pillar">
+          <span class="pillar-num">01 / <span data-l="es">ORQUESTACIÓN</span><span data-l="en">ORCHESTRATION</span></span>
+          <h3><span data-l="es">Plataforma multiagente en Microsoft Teams</span><span data-l="en">Microsoft Teams multi-agent platform</span></h3>
+          <p>
+            <span data-l="es">Sistema institucional sobre Copilot Studio para soporte TI y servicios corporativos: delegación entre dominios y escalamiento a tickets prellenados desde el contexto conversacional, sujetos a revisión humana.</span>
+            <span data-l="en">Institutional Copilot Studio system for IT support and corporate services: cross-domain delegation and escalation to tickets prefilled from conversation context, subject to human review.</span>
+          </p>
+        </article>
+
+        <article class="pillar">
+          <span class="pillar-num">02 / <span data-l="es">EVALUACIÓN</span><span data-l="en">EVALUATION</span></span>
+          <h3><span data-l="es">Suite de evaluación agéntica</span><span data-l="en">Agent-based evaluation suite</span></h3>
+          <p>
+            <span data-l="es">Agentes evaluadores ejecutan escenarios derivados de registros operativos. Combina regresión determinista, LLM-as-judge agnóstico de proveedor y simulación por perfiles para atribuir fallos de ruteo, delegación y calidad.</span>
+            <span data-l="en">Evaluator agents execute scenarios grounded in operational records, combining deterministic regression, provider-agnostic LLM-as-judge scoring, and persona simulation to attribute routing, delegation, and quality failures.</span>
+          </p>
+        </article>
+
+        <article class="pillar">
+          <span class="pillar-num">03 / RETRIEVAL</span>
+          <h3><span data-l="es">GraphRAG multilingüe (5 idiomas)</span><span data-l="en">Multilingual GraphRAG (5 languages)</span></h3>
+          <p>
+            <span data-l="es">Capa end-to-end de document intelligence sobre corpus agrícolas con OCR ruidoso y layouts irregulares: parsing, chunking, extracción estructurada de metadatos, embeddings y almacenamiento vectorial.</span>
+            <span data-l="en">End-to-end document-intelligence layer over agricultural corpora with noisy OCR and irregular layouts: parsing, chunking, structured metadata extraction, embeddings, and vector storage.</span>
+          </p>
+        </article>
+
+        <article class="pillar">
+          <span class="pillar-num">04 / <span data-l="es">INFRAESTRUCTURA</span><span data-l="en">INFRASTRUCTURE</span></span>
+          <h3><span data-l="es">Servidores MCP en producción</span><span data-l="en">Production MCP servers</span></h3>
+          <p>
+            <span data-l="es">Servidores MCP de la unidad de TI (concientización en seguridad, LMS y monitoreo de disponibilidad) con inicio de sesión único Entra ID, en contenedores sobre un VPS propio autogestionado.</span>
+            <span data-l="en">IT unit MCP servers (security awareness, LMS, and uptime monitoring) with Entra ID single sign-on, containerized on a self-managed VPS.</span>
+          </p>
+        </article>
+      </div>
+
+      <div class="arch-strip" aria-label="Flujo institucional de operación y evaluación" tabindex="0" role="region">
+        <div class="arch-flow">
+          <div class="arch-node"><span data-l="es">Documentos y registros<br />OCR ruidoso · 5 idiomas</span><span data-l="en">Docs &amp; operational logs<br />noisy OCR · 5 languages</span></div>
+          <span class="arch-arrow" aria-hidden="true">→</span>
+          <div class="arch-node arch-node--accent"><span data-l="es">GraphRAG + Multiagente<br />Copilot Studio · MCP + SSO</span><span data-l="en">GraphRAG + Multi-agent<br />Copilot Studio · MCP + SSO</span></div>
+          <span class="arch-arrow" aria-hidden="true">→</span>
+          <div class="arch-node"><span data-l="es">Evaluación continua<br />regresión + LLM-as-judge</span><span data-l="en">Continuous evaluation<br />regression + LLM-as-judge</span></div>
+          <span class="arch-arrow" aria-hidden="true">→</span>
+          <div class="arch-node"><span data-l="es">Revisión humana<br />tickets prellenados</span><span data-l="en">Human review<br />prefilled tickets</span></div>
+        </div>
+      </div>
+
+      <div class="cip-extras">
+        <div>
+          <strong><span data-l="es">Recuperación de SLA</span><span data-l="en">SLA reporting recovery</span></strong>
+          <span data-l="es">Cuando un componente del proveedor perdió soporte, reconstruí las métricas desde el histórico de tickets y llevé el reemplazo a producción.</span>
+          <span data-l="en">When a vendor component lost support, rebuilt SLA metrics from historical ticket data and shipped the replacement to production.</span>
+        </div>
+        <div>
+          <strong><span data-l="es">Seguridad (Microsoft Graph)</span><span data-l="en">Security (Microsoft Graph)</span></strong>
+          <span data-l="es">Detecté permisos cross-organización mal configurados durante una prueba de integración y redacté el aviso que escaló el Head of IT.</span>
+          <span data-l="en">Found misconfigured cross-organization permissions during a Graph integration test and wrote the notice escalated by the Head of IT.</span>
+        </div>
+        <div>
+          <strong><span data-l="es">Habilitación de IA</span><span data-l="en">AI enablement</span></strong>
+          <span data-l="es">Diseñé y codicté un taller de Claude para 13 personas de TI (2 × 2 h) con evaluación de conocimientos antes y después.</span>
+          <span data-l="en">Designed and co-taught a Claude workshop for 13 IT staff (2 × 2 h) with before-and-after knowledge assessment.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wachi + Potato-ACHIS + Visma -->
+    <section class="work-split" aria-label="Sistemas y experiencia previa">
+      <article class="wachi-card" id="wachi">
+        <div class="wachi-media">
+          <video
+            data-wachi-video
+            src="../assets/wachi-loop.webm"
+            loop
+            muted
+            playsinline
+            preload="metadata"
+            aria-label="Loop de la interfaz de rutas peatonales de Wachi v1"
+          ></video>
+          <span class="media-caption-pill"><span data-l="es">Captura de la v1</span><span data-l="en">v1 capture</span></span>
+          <button type="button" class="media-pause-btn" data-video-toggle aria-label="Pausar video">❚❚</button>
+        </div>
+
+        <div class="wachi-body">
+          <div class="work-item-head">
+            <span class="badge badge--blue">
+              <span class="badge-dot badge-dot--blue" aria-hidden="true"></span>
+              <span data-l="es">DEMO EN VIVO · El Comercio Lab</span>
+              <span data-l="en">LIVE DEMO · El Comercio Lab</span>
+            </span>
+          </div>
+          <h3><span data-l="es">Wachi — Ruteo peatonal sensible al riesgo</span><span data-l="en">Wachi — Risk-Aware Pedestrian Routing</span></h3>
+          <p>
+            <span data-l="es">Ruteador peatonal para Lima que acompaña la ruta más corta con una más tranquila (menos robos y hurtos registrados a ≤150 m), ofrecida solo si reduce esa exposición al menos 20 % con un desvío de hasta +15 % o +5 min.</span>
+            <span data-l="en">Pedestrian router for Lima pairing the shortest route with a calmer alternative (fewer registered robberies and thefts within 150 m), offered only if exposure drops at least 20% within a detour of +15% or +5 min.</span>
+          </p>
+          <p class="wachi-metrics">≤150 m · −20 % exposición · desvío ≤ +15 % o +5 min</p>
+          <div style="margin-top: auto; padding-top: 8px;">
+            <a class="btn btn--soft-green" href="https://wachi.rosewt.dev/" target="_blank" rel="noopener noreferrer">
+              <span data-l="es">Abrir demo en vivo ↗</span>
+              <span data-l="en">Open live demo ↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <div class="work-stack-right">
+        <article class="work-item-card" id="potato-achis">
+          <div class="work-item-head">
+            <h3>Potato-ACHIS</h3>
+            <span class="badge badge--green"><span data-l="es">ESTABLE</span><span data-l="en">STABLE</span></span>
+          </div>
+          <p>
+            <span data-l="es">Adaptación de dominio multidominio (MDFAN: alineación adversarial + MMD) para clasificación de enfermedades en papa bajo condiciones de campo andino, con backbones intercambiables (MobileNetV3 / ResNet50) y rechazo open-set OOD.</span>
+            <span data-l="en">Multi-source domain adaptation (MDFAN: adversarial + MMD alignment) for Andean potato disease classification, with swappable backbones (MobileNetV3 / ResNet50) and open-set OOD rejection.</span>
+          </p>
+          <div class="tag-row">
+            <span class="tag">PyTorch</span>
+            <span class="tag">timm</span>
+            <span class="tag">Hydra</span>
+            <span class="tag">uv</span>
+            <span class="tag">ruff</span>
+            <span class="tag">mypy</span>
+            <span class="tag">CI</span>
+          </div>
+          <div style="margin-top: 4px;">
+            <a class="btn" href="https://github.com/R0SEWT/potato-achis" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="work-item-card" id="visma">
+          <div class="work-item-head">
+            <h3>Visma LATAM · QA Trainee</h3>
+            <span class="badge badge--muted"><span data-l="es">Dic 2024 – Oct 2025</span><span data-l="en">Dec 2024 – Oct 2025</span></span>
+          </div>
+          <p>
+            <span data-l="es">Agente basado en LLM que transforma especificaciones funcionales en escenarios E2E ejecutables. Extracción de selectores y estado del DOM integrando suites Cypress generadas en Jenkins como regresión para flujos críticos.</span>
+            <span data-l="en">LLM-driven agent turning functional specifications into executable E2E scenarios. DOM-aware selector and state extraction integrating generated Cypress suites into Jenkins for critical regression workflows.</span>
+          </p>
+          <div class="tag-row">
+            <span class="tag">LLM agents</span>
+            <span class="tag">Cypress</span>
+            <span class="tag">DOM extraction</span>
+            <span class="tag">Jenkins</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Compact profile & technical stack -->
+    <section aria-labelledby="stack-heading">
+      <div class="section-rule">
+        <span class="dot" aria-hidden="true"></span>
+        <h2 id="stack-heading" class="eyebrow">
+          <span data-l="es">Formación y foco técnico</span>
+          <span data-l="en">Education and technical focus</span>
+        </h2>
+      </div>
+
+      <div class="profile-grid">
+        <div class="info-card">
+          <h3><span data-l="es">Educación y certificación</span><span data-l="en">Education &amp; certification</span></h3>
+          <div class="kv-list" style="margin-top: 6px;">
+            <div class="kv-row">
+              <span class="kv-key">UPC · Lima</span>
+              <span class="kv-val"><span data-l="es">Ciencias de la Computación (graduación prevista: fines de 2026)</span><span data-l="en">B.Sc. Computer Science (expected late 2026)</span></span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key">Anthropic</span>
+              <span class="kv-val">Claude Certified Architect – Professional (nov. 2026 – nov. 2027)</span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Idiomas</span><span data-l="en">Languages</span></span>
+              <span class="kv-val"><span data-l="es">Español (nativo) · Inglés (intermedio)</span><span data-l="en">Spanish (native) · English (intermediate)</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3><span data-l="es">Stack principal</span><span data-l="en">Core stack</span></h3>
+          <div class="kv-list" style="margin-top: 6px;">
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Retrieval y agentes</span><span data-l="en">Retrieval &amp; agents</span></span>
+              <span class="kv-val">LlamaIndex, Qdrant, Copilot Studio, Power Automate, MCP, multi-agent orchestration</span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Evaluación e inv.</span><span data-l="en">Eval &amp; research</span></span>
+              <span class="kv-val">Python, PyTorch, scikit-learn, LLM-as-judge, experimental design, robustness &amp; uncertainty</span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Datos y backend</span><span data-l="en">Data &amp; backend</span></span>
+              <span class="kv-val">FastAPI, H3, DuckDB, PostgreSQL, ETL, REST APIs</span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Infra y seguridad</span><span data-l="en">Infra &amp; security</span></span>
+              <span class="kv-val">Entra ID (SSO), Docker, Caddy, Azure Container Apps, GitHub Actions, Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Rody Vilchez · CIP–CGIAR · Lima, Perú (UTC−5)</span>
+      <div class="footer-links">
+        <a href="mailto:rody@rosewt.dev">rody@rosewt.dev</a>
+        <a href="https://github.com/R0SEWT" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/r0sewt/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <button type="button" data-cv-demo>CV ↓</button>
+        <a href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">.vcf</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-action-bar" role="region" aria-label="Acciones rápidas de contacto">
+    <button type="button" class="mab-btn mab-btn--email" data-copy-text="rody@rosewt.dev">rody@rosewt.dev</button>
+    <button type="button" class="mab-btn mab-btn--cv" data-cv-demo>CV ↓</button>
+    <a class="mab-btn mab-btn--vcf" href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard"><span data-l="es">Guardar .vcf</span><span data-l="en">Save .vcf</span></a>
+  </div>
+
+  <script src="../app.js" defer></script>
+</body>
+</html>
