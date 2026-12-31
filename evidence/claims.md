@@ -45,7 +45,7 @@ Support references use one of these prefixes:
 ### exp-visma-001
 - `surface`: `both`
 - `publicable`: `yes`
-- `claim`: QA Trainee at Visma LATAM, Lima, Peru, Dec 2024 to Oct 2025.
+- `claim`: QA Trainee at Visma LATAM, Lima, Peru, Dec 2024 to Sep 2025.
 - `supports`:
   - `vault_doc`: `visma_employment_2024_12`
   - `vault_doc`: `visma_employment_2025_04`
@@ -90,15 +90,6 @@ Support references use one of these prefixes:
 - `claim`: When a vendor component of CIP's ticketing system lost support, rebuilt the SLA metrics from historical ticket data and shipped the replacement to production (2026).
 - `supports`:
   - `vault_doc`: `cip_sla_replacement_2026`
-  - _Note._ Generic wording (no affected institution, internal system names or internal figures),
-    approved by the author on 2026-11-28. Index the internal records in `.cv-vault/INDEX.md`.
-
-### sys-cip-security-001
-- `surface`: `both`
-- `publicable`: `yes`
-- `claim`: Found misconfigured cross-organization permissions during a Microsoft Graph integration test and wrote the security notice CIP's Head of IT escalated (Sep 2026).
-- `supports`:
-  - `vault_doc`: `cip_security_notice_2026_09`
   - _Note._ Generic wording (no affected institution, internal system names or internal figures),
     approved by the author on 2026-11-28. Index the internal records in `.cv-vault/INDEX.md`.
 
@@ -299,7 +290,7 @@ line — see `rv-486`.
 ### edu-upc-001
 - `surface`: `both`
 - `publicable`: `yes`
-- `claim`: B.Sc. Computer Science student at UPC, expected graduation in 2026-2.
+- `claim`: B.Sc. Computer Science at UPC.
 - `supports`:
   - `public_url`: `https://www.linkedin.com/in/r0sewt/`
 

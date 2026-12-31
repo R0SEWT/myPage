@@ -12,7 +12,7 @@ export const PROFILE = {
   },
 };
 
-export const EDUCATION = 'B.Sc. Computer Science, UPC — expected 2026-2';
+export const EDUCATION = 'B.Sc. Computer Science, UPC';
 
 export const CERTIFICATIONS = [
   'Claude Certified Architect – Professional — Anthropic (Nov 2026 to Nov 2027)',

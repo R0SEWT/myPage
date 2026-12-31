@@ -2,7 +2,7 @@
 
 > Applied ML engineer working at the intersection of agent systems, retrieval, and evaluation under imperfect data.
 > Assistant – Artificial Intelligence at the International Potato Center (CIP, CGIAR), Lima, Peru; AI Intern there from Oct 2025 to Oct 2026.
-> B.Sc. Computer Science at Universidad Peruana de Ciencias Aplicadas (UPC), expected late 2026.
+> B.Sc. Computer Science at Universidad Peruana de Ciencias Aplicadas (UPC).
 
 ## Summary
 
@@ -15,7 +15,7 @@ Rody Vilchez is an Applied ML Engineer who designs machine learning systems for 
 - Evaluation (LLM-as-judge, deterministic regression, persona-driven simulation, robustness and uncertainty)
 - Urban ML (geospatial modeling, H3 panels, measurement and reporting bias, cross-city transfer)
 - Document intelligence (document AI, PDF parsing, OCR pipelines, layout analysis, structured metadata extraction)
-- Production operations (MCP servers with enterprise single sign-on, SLA reporting, security notices)
+- Production operations (MCP servers with enterprise single sign-on, SLA reporting)
 - AI governance (procedural drift, citation-checked findings, human ownership of conflicts)
 
 ## Capabilities
@@ -54,7 +54,6 @@ Period: Oct 2025 – Present
 - Part of the core organizing team of CIP's AI-griculture Challenge 2026 hackathon, responsible for data and operations. Prepared the Track 1 image benchmark (6,400+ field photos, 325 label conflicts resolved, reproducible CNN baselines) and released it on Hugging Face with gated access. Ran the blind team pre-selection and provisioned isolated GitHub, Hugging Face and cloud environments for about 70 external participants
 - Built and operates in production the IT unit's MCP servers (security awareness, LMS and uptime monitoring), with Entra ID single sign-on, containerized on a self-managed VPS
 - When a vendor component lost support, rebuilt the SLA metrics from historical ticket data and shipped the replacement to production
-- Found misconfigured cross-organization permissions during a Microsoft Graph integration test and wrote the security notice the Head of IT escalated
 - Designed and co-taught a Claude workshop for 13 IT staff (2 × 2 h), with a before-and-after knowledge assessment
 
 ## Experience — Visma LATAM
@@ -62,7 +61,7 @@ Period: Oct 2025 – Present
 Role: QA Trainee
 Organization: Visma LATAM
 Location: Lima, Peru
-Period: Dec 2024 – Oct 2025
+Period: Dec 2024 – Sep 2025
 
 - Built an LLM-driven agent that transforms functional specifications into executable end-to-end scenarios
 - Engineered DOM-aware selector and state extraction, integrating generated Cypress suites into Jenkins as regression coverage for critical workflows
@@ -147,7 +146,7 @@ Spanish (native), English (intermediate)
 
 ## Education
 
-B.Sc. Computer Science — Universidad Peruana de Ciencias Aplicadas (UPC), expected late 2026
+B.Sc. Computer Science — Universidad Peruana de Ciencias Aplicadas (UPC)
 
 ## Certifications
 
