@@ -93,15 +93,6 @@ Support references use one of these prefixes:
   - _Note._ Generic wording (no affected institution, internal system names or internal figures),
     approved by the author on 2026-11-28. Index the internal records in `.cv-vault/INDEX.md`.
 
-### sys-cip-security-001
-- `surface`: `both`
-- `publicable`: `yes`
-- `claim`: Found misconfigured cross-organization permissions during a Microsoft Graph integration test and wrote the security notice CIP's Head of IT escalated (Sep 2026).
-- `supports`:
-  - `vault_doc`: `cip_security_notice_2026_09`
-  - _Note._ Generic wording (no affected institution, internal system names or internal figures),
-    approved by the author on 2026-11-28. Index the internal records in `.cv-vault/INDEX.md`.
-
 ### sys-visma-testgen-001
 - `surface`: `both`
 - `publicable`: `yes`
