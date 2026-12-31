@@ -2,7 +2,7 @@
 
 > Applied ML engineer working at the intersection of agent systems, retrieval, and evaluation under imperfect data.
 > Assistant – Artificial Intelligence at the International Potato Center (CIP, CGIAR), Lima, Peru; AI Intern there from Oct 2025 to Oct 2026.
-> B.Sc. Computer Science at Universidad Peruana de Ciencias Aplicadas (UPC), expected late 2026.
+> B.Sc. Computer Science at Universidad Peruana de Ciencias Aplicadas (UPC).
 
 ## Summary
 
@@ -62,7 +62,7 @@ Period: Oct 2025 – Present
 Role: QA Trainee
 Organization: Visma LATAM
 Location: Lima, Peru
-Period: Dec 2024 – Oct 2025
+Period: Dec 2024 – Sep 2025
 
 - Built an LLM-driven agent that transforms functional specifications into executable end-to-end scenarios
 - Engineered DOM-aware selector and state extraction, integrating generated Cypress suites into Jenkins as regression coverage for critical workflows
@@ -147,7 +147,7 @@ Spanish (native), English (intermediate)
 
 ## Education
 
-B.Sc. Computer Science — Universidad Peruana de Ciencias Aplicadas (UPC), expected late 2026
+B.Sc. Computer Science — Universidad Peruana de Ciencias Aplicadas (UPC)
 
 ## Certifications
 

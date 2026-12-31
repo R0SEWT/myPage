@@ -45,7 +45,7 @@ Support references use one of these prefixes:
 ### exp-visma-001
 - `surface`: `both`
 - `publicable`: `yes`
-- `claim`: QA Trainee at Visma LATAM, Lima, Peru, Dec 2024 to Oct 2025.
+- `claim`: QA Trainee at Visma LATAM, Lima, Peru, Dec 2024 to Sep 2025.
 - `supports`:
   - `vault_doc`: `visma_employment_2024_12`
   - `vault_doc`: `visma_employment_2025_04`
@@ -299,7 +299,7 @@ line — see `rv-486`.
 ### edu-upc-001
 - `surface`: `both`
 - `publicable`: `yes`
-- `claim`: B.Sc. Computer Science student at UPC, expected graduation in 2026-2.
+- `claim`: B.Sc. Computer Science at UPC.
 - `supports`:
   - `public_url`: `https://www.linkedin.com/in/r0sewt/`
 
