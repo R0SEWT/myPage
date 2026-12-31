@@ -351,7 +351,8 @@ export const openSource: OpenSourceRow[] = [
 /* -------------------------------------------------------------- 04 career */
 
 export interface CareerRow {
-  when: Bi;
+  /** Left out when the row carries no date. */
+  when?: Bi;
   current: boolean;
   /**
    * Job titles stay as held, so both variants read the same. The degree is
@@ -387,8 +388,6 @@ export const career: CareerRow[] = [
     },
   },
   {
-    // This row carries no date.
-    when: { es: '', en: '' },
     current: false,
     role: { es: 'Ciencias de la Computación', en: 'B.Sc. Computer Science' },
     org: 'UPC · LIMA',

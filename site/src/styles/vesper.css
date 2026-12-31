@@ -2237,6 +2237,13 @@ body.is-doc {
     padding: 1.375rem 0;
   }
 
+  /* No date, so no empty track and gap above the heading. */
+  .lin-row--undated {
+    grid-template-areas:
+      'head'
+      'desc';
+  }
+
   /* The stats bar is decoration (aria-hidden) and, on a phone, cost ~9% of
      the viewport while clipping its own columns. The pane takes the room;
      the section readout already lives in the top bar and the pill. */
