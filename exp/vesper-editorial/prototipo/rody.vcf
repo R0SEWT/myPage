@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Vilchez Marin;Rody;;;
+FN:Rody Vilchez
+ORG:International Potato Center (CIP-CGIAR)
+TITLE:Assistant - Artificial Intelligence | Applied ML Engineer
+EMAIL;TYPE=INTERNET,PREF:rody@rosewt.dev
+URL;TYPE=WORK:https://rosewt.dev
+URL;TYPE=GITHUB:https://github.com/R0SEWT
+URL;TYPE=LINKEDIN:https://www.linkedin.com/in/r0sewt/
+ADR;TYPE=WORK:;;Lima;;;Peru
+NOTE:Applied ML Engineer at CIP-CGIAR. Multi-agent systems, evaluation, multilingual GraphRAG, MCP servers, and urban ML research.
+END:VCARD

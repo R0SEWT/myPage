@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>What Survives an Uneven Record? (Infelix) — Rody Vilchez</title>
+  <meta name="description" content="SIMBig 2026 · 1.er autor · Tesis UPC: riesgo delictivo latente bajo sesgo de reporte en 43 distritos de Lima–Callao con transferencia a Arequipa, Cusco y Piura." />
+  <meta name="author" content="Rody Vilchez" />
+  <meta name="theme-color" content="#050707" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050707'/%3E%3Cpath d='M26 14h12v10h10v16H38v10H26V40H16V24h10z' fill='none' stroke='%233be0a6' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%233be0a6'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Rody Vilchez" />
+  <meta property="og:title" content="What Survives an Uneven Record? (Infelix) — Rody Vilchez" />
+  <meta property="og:description" content="Presentado en SIMBig 2026 (UCSP Arequipa). Panel H3 de 11 fuentes, modelo bayesiano y transferencia entre ciudades bajo sesgo de reporte." />
+  <meta property="og:image" content="https://rosewt.dev/assets/og/og-infelix.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://rosewt.dev/assets/og/og-infelix.png" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "What Survives an Uneven Record? Fine-Grained Crime Prediction under Reporting Bias: Evidence from Peru",
+      "author": [
+        { "@type": "Person", "name": "Rody Vilchez" },
+        { "@type": "Person", "name": "Christian Velasquez" },
+        { "@type": "Person", "name": "Carlos Alarcon" }
+      ],
+      "isPartOf": {
+        "@type": "Event",
+        "name": "SIMBig 2026",
+        "startDate": "2026-10-30",
+        "location": "Universidad Católica San Pablo, Arequipa, Peru"
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+  <script>try{if(localStorage.getItem('ve-lang')==='en'){document.documentElement.setAttribute('data-lang','en');document.documentElement.lang='en';}}catch(e){}</script>
+</head>
+<body>
+  <div class="aurora-layer aurora-layer--infelix" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <a href="#main" class="skip-link"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="header-back header-back--show" href="../research/">← /research</a>
+      <a class="brand" href="../">
+        <img class="brand-mark" src="../assets/chakana.svg" alt="" width="15" height="15" aria-hidden="true" />
+        <span>R.VILCHEZ</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="../"><span data-l="es">Inicio</span><span data-l="en">Home</span></a></li>
+          <li><a href="../research/" aria-current="page"><span data-l="es">Investigación</span><span data-l="en">Research</span></a></li>
+          <li><a href="../work/"><span data-l="es">Trabajo</span><span data-l="en">Work</span></a></li>
+        </ul>
+      </nav>
+      <div class="header-utils">
+        <button type="button" class="util-link" data-cv-demo>CV ↓</button>
+        <a class="util-link" href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">vCard</a>
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn" data-set-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-btn" popovertarget="mobile-menu" popovertargetaction="toggle" aria-controls="mobile-menu" aria-label="Abrir menú">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="2.5" y1="5" x2="15.5" y2="5"></line>
+            <line x1="2.5" y1="9" x2="15.5" y2="9"></line>
+            <line x1="2.5" y1="13" x2="15.5" y2="13"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-menu" class="mobile-menu" popover="auto" aria-label="Menú móvil">
+    <ul>
+      <li><a href="../"><span data-l="es">Inicio</span><span data-l="en">Home</span><span>→</span></a></li>
+      <li><a href="../research/"><span data-l="es">Investigación</span><span data-l="en">Research</span><span>→</span></a></li>
+      <li><a href="../work/"><span data-l="es">Trabajo</span><span data-l="en">Work</span><span>→</span></a></li>
+      <li class="menu-divider" aria-hidden="true"></li>
+      <li><a href="../imitator/">Imitator <span>→</span></a></li>
+      <li><a href="./" aria-current="page">Infelix <span>·</span></a></li>
+      <li class="menu-divider" aria-hidden="true"></li>
+      <li><button type="button" class="menu-action" data-cv-demo><span data-l="es">Descargar CV (ES)</span><span data-l="en">Download CV (EN)</span><span>↓</span></button></li>
+      <li><a href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard"><span data-l="es">Guardar contacto (.vcf)</span><span data-l="en">Save contact (.vcf)</span><span>+</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="page">
+    <div class="crumb-row">
+      <a class="crumb-back" href="../research/">← /research</a>
+      <span class="badge badge--violet badge--wrap">
+        <span class="badge-dot badge-dot--violet" aria-hidden="true"></span>
+        <span data-l="es">PRESENTADO · SIMBig 2026 · 1.er autor</span>
+        <span data-l="en">PRESENTED · SIMBig 2026 · first author</span>
+      </span>
+    </div>
+
+    <section class="infelix-hero">
+      <div>
+        <h1 class="detail-title">What Survives an Uneven Record?</h1>
+        <p class="infelix-subtitle">
+          Fine-Grained Crime Prediction under Reporting Bias: Evidence from Peru · Infelix · <span data-l="es">Tesis UPC 2025–2026</span><span data-l="en">UPC thesis 2025–2026</span>
+        </p>
+        <p class="page-lede" style="margin-top: 8px; margin-bottom: 20px;">
+          <span data-l="es">Estudio qué aprenden los modelos de riesgo delictivo cuando los registros están condicionados por quién denuncia, qué logra geocodificarse y en qué ciudad se entrenan — combinando encuestas de victimización y un panel geoespacial H3 de 11 fuentes.</span>
+          <span data-l="en">I study what crime-risk models learn when records are shaped by who reports, what gets geocoded, and which city you train on — combining victimization surveys with an 11-source H3 geospatial panel.</span>
+        </p>
+
+        <div class="home-actions infelix-actions" style="margin-top: 0;">
+          <a class="btn btn--primary" href="https://github.com/R0SEWT/Crime-Prediction-Learn-under-Reporting-Bias" target="_blank" rel="noopener noreferrer">
+            <span data-l="es">Repo y replicación ↗</span>
+            <span data-l="en">Repo &amp; replication ↗</span>
+          </a>
+          <a class="btn" href="https://simbig.org/SIMBig2026/en/program.html" target="_blank" rel="noopener noreferrer">
+            <span data-l="es">Programa SIMBig ↗</span>
+            <span data-l="en">SIMBig program ↗</span>
+          </a>
+          <span class="btn btn--disabled btn--wide-mobile" aria-disabled="true">
+            <span data-l="es">Preprint / DOI (pendiente)</span>
+            <span data-l="en">Preprint / DOI (pending)</span>
+          </span>
+        </div>
+      </div>
+
+      <figure class="infelix-map-card" style="margin: 0;">
+        <svg viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema ilustrativo de malla hexagonal H3 representando Lima–Callao">
+          <defs>
+            <linearGradient id="coast" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#17232c" stop-opacity="0.55" />
+              <stop offset="100%" stop-color="#070a0d" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <!-- Faint coastline / sea shading -->
+          <path d="M0 0 H155 C140 50 108 98 118 145 C128 190 158 220 185 260 H0 Z" fill="url(#coast)" />
+          <path d="M155 0 C140 50 108 98 118 145 C128 190 158 220 185 260" stroke="rgba(134,173,255,0.22)" stroke-width="1.2" stroke-dasharray="4 4" />
+          <!-- Schematic H3 hex clusters -->
+          <g stroke="rgba(176,165,255,0.34)" stroke-width="1.15">
+            <!-- Row 1 -->
+            <polygon points="184,36 206,24 228,36 228,60 206,72 184,60" fill="rgba(59,224,166,0.10)" />
+            <polygon points="228,36 250,24 272,36 272,60 250,72 228,60" fill="rgba(139,123,255,0.14)" />
+            <polygon points="272,36 294,24 316,36 316,60 294,72 272,60" fill="rgba(70,120,246,0.10)" />
+            <!-- Row 2 -->
+            <polygon points="162,72 184,60 206,72 206,96 184,108 162,96" fill="rgba(139,123,255,0.20)" />
+            <polygon points="206,72 228,60 250,72 250,96 228,108 206,96" fill="rgba(139,123,255,0.34)" stroke="#b0a5ff" />
+            <polygon points="250,72 272,60 294,72 294,96 272,108 250,96" fill="rgba(59,224,166,0.22)" stroke="#3be0a6" />
+            <polygon points="294,72 316,60 338,72 338,96 316,108 294,96" fill="rgba(139,123,255,0.12)" />
+            <polygon points="338,72 360,60 382,72 382,96 360,108 338,96" fill="rgba(70,120,246,0.08)" />
+            <!-- Row 3 -->
+            <polygon points="140,108 162,96 184,108 184,132 162,144 140,132" fill="rgba(70,120,246,0.18)" />
+            <polygon points="184,108 206,96 228,108 228,132 206,144 184,132" fill="rgba(59,224,166,0.30)" stroke="#3be0a6" />
+            <polygon points="228,108 250,96 272,108 272,132 250,144 228,132" fill="rgba(139,123,255,0.42)" stroke="#c7bfff" />
+            <polygon points="272,108 294,96 316,108 316,132 294,144 272,132" fill="rgba(139,123,255,0.22)" />
+            <polygon points="316,108 338,96 360,108 360,132 338,144 316,132" fill="rgba(59,224,166,0.12)" />
+            <!-- Row 4 -->
+            <polygon points="162,144 184,132 206,144 206,168 184,180 162,168" fill="rgba(139,123,255,0.16)" />
+            <polygon points="206,144 228,132 250,144 250,168 228,180 206,168" fill="rgba(70,120,246,0.22)" />
+            <polygon points="250,144 272,132 294,144 294,168 272,180 250,168" fill="rgba(59,224,166,0.26)" stroke="#3be0a6" />
+            <polygon points="294,144 316,132 338,144 338,168 316,180 294,168" fill="rgba(139,123,255,0.14)" />
+            <!-- Row 5 -->
+            <polygon points="184,180 206,168 228,180 228,204 206,216 184,204" fill="rgba(70,120,246,0.10)" />
+            <polygon points="228,180 250,168 272,180 272,204 250,216 228,204" fill="rgba(139,123,255,0.24)" />
+            <polygon points="272,180 294,168 316,180 316,204 294,216 272,204" fill="rgba(59,224,166,0.14)" />
+            <!-- Row 6 -->
+            <polygon points="250,216 272,204 294,216 294,240 272,252 250,240" fill="rgba(139,123,255,0.10)" />
+          </g>
+          <text x="20" y="34" fill="rgba(184,192,190,0.65)" font-family="JetBrains Mono, monospace" font-size="10">OCÉANO PACÍFICO</text>
+          <text x="304" y="246" fill="rgba(199,191,255,0.85)" font-family="JetBrains Mono, monospace" font-size="10">LIMA–CALLAO · H3</text>
+        </svg>
+        <figcaption class="infelix-map-caption">
+          <span><span data-l="es">Esquema ilustrativo de malla H3</span><span data-l="en">Illustrative H3 hex schematic</span></span>
+          <span>43 <span data-l="es">distritos</span><span data-l="en">districts</span></span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="findings-grid" aria-label="Hallazgos principales">
+      <article class="finding-card">
+        <span class="finding-stat finding-stat--violet">43</span>
+        <h3><span data-l="es">Distritos de Lima–Callao</span><span data-l="en">Lima–Callao districts</span></h3>
+        <p>
+          <span data-l="es">Modelo bayesiano sobre encuestas de victimización para estimar riesgo latente bajo subregistro. Los datos censales fueron la única fuente que mejoró consistentemente las predicciones dentro de cada distrito.</span>
+          <span data-l="en">Bayesian model over victimization surveys estimating latent risk under under-reporting. Census data were the only source that consistently improved predictions within districts.</span>
+        </p>
+      </article>
+
+      <article class="finding-card">
+        <span class="finding-stat finding-stat--green">11</span>
+        <h3><span data-l="es">Fuentes en panel H3</span><span data-l="en">H3 panel sources</span></h3>
+        <p>
+          <span data-l="es">Integración de Sentinel-2, VIIRS, OSM, WorldPop, Street View y datos censales/operativos en una malla espacial uniforme para evaluar señal real frente a sesgos de captura.</span>
+          <span data-l="en">Integration of Sentinel-2, VIIRS, OSM, WorldPop, Street View, and census/operational data on a uniform hex grid to separate signal from capture bias.</span>
+        </p>
+      </article>
+
+      <article class="finding-card">
+        <span class="finding-stat finding-stat--blue">3</span>
+        <h3><span data-l="es">Ciudades de transferencia</span><span data-l="en">Transfer cities</span></h3>
+        <p>
+          <span data-l="es">Features aprendidas en Lima igualaron modelos con un año de datos locales en Arequipa y se mantuvieron competitivas en Cusco y Piura. La calidad del registro —no solo la arquitectura— gobierna la evaluabilidad.</span>
+          <span data-l="en">Features learned in Lima matched models with one year of local data in Arequipa and stayed competitive in Cusco and Piura. Record quality—not only architecture—determines when a system can be evaluated and transferred.</span>
+        </p>
+      </article>
+    </section>
+
+    <section class="detail-grid">
+      <div class="prose-card">
+        <div>
+          <p class="eyebrow" style="margin-bottom: 10px;"><span data-l="es">Registro oficial · SIMBig 2026</span><span data-l="en">Official record · SIMBig 2026</span></p>
+          <div class="kv-list">
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Título oficial</span><span data-l="en">Official title</span></span>
+              <span class="kv-val"><strong>What Survives an Uneven Record? Fine-Grained Crime Prediction under Reporting Bias: Evidence from Peru</strong></span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Autores</span><span data-l="en">Authors</span></span>
+              <span class="kv-val">Rody Vilchez* (<span data-l="es">presentador</span><span data-l="en">presenting author</span>), Christian Velasquez, Carlos Alarcon</span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Fecha y sesión</span><span data-l="en">Date &amp; session</span></span>
+              <span class="kv-val"><span data-l="es">Viernes 30 de octubre de 2026 · 15:00–15:15 (UTC−5) · Session 3: Education, Society and Machine Learning Applications</span><span data-l="en">Friday, October 30, 2026 · 15:00–15:15 (UTC−5) · Session 3: Education, Society and Machine Learning Applications</span></span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Sede</span><span data-l="en">Venue</span></span>
+              <span class="kv-val">Universidad Católica San Pablo (UCSP), Arequipa, Perú</span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-key"><span data-l="es">Actas</span><span data-l="en">Proceedings</span></span>
+              <span class="kv-val"><span data-l="es">Springer CCIS (pendiente de volumen/DOI; el programa no distingue aún categoría full/short).</span><span data-l="en">Springer CCIS (volume/DOI pending; program does not yet label full vs. short category).</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bibtex-box">
+          <div class="bibtex-head">
+            <span class="eyebrow"><span data-l="es">BibTeX provisional (sin DOI aún)</span><span data-l="en">Provisional BibTeX (DOI pending)</span></span>
+            <span class="copy-wrap">
+              <button type="button" class="btn btn--mono" style="min-block-size: 32px; padding: 4px 10px; font-size: 0.72rem;" command="--copy" commandfor="inf-bibtex" aria-label="Copiar BibTeX provisional de Infelix">
+                <span data-l="es">Copiar BibTeX</span><span data-l="en">Copy BibTeX</span>
+              </button>
+              <span class="copy-tip" role="status"></span>
+            </span>
+          </div>
+          <pre id="inf-bibtex"><code>@inproceedings{vilchez2026uneven,
+  author    = {Vilchez, Rody and Velasquez, Christian and Alarcon, Carlos},
+  title     = {What Survives an Uneven Record? Fine-Grained Crime Prediction under Reporting Bias: Evidence from Peru},
+  booktitle = {13th International Conference on Information Management and Big Data (SIMBig 2026)},
+  year      = {2026},
+  note      = {Presented Oct 30, 2026, UCSP Arequipa. Proceedings forthcoming in Springer CCIS.}
+}</code></pre>
+        </div>
+      </div>
+
+      <aside class="side-stack">
+        <div class="info-card">
+          <h3><span data-l="es">Contacto directo</span><span data-l="en">Direct contact</span></h3>
+          <p><span data-l="es">¿Nos conocimos en SIMBig 2026 o leíste el repo? Escríbeme o guarda mi contacto para seguir la conversación.</span><span data-l="en">Met at SIMBig 2026 or browsed the repo? Reach out or save my contact to keep in touch.</span></p>
+          <a class="btn btn--primary" href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">
+            <span data-l="es">Guardar contacto (.vcf)</span>
+            <span data-l="en">Save contact (.vcf)</span>
+          </a>
+        </div>
+
+        <nav class="related-card" aria-label="Obras relacionadas">
+          <a href="../imitator/"><span>Imitator (CCIS 2895 · WAIMLAp 2026)</span><span aria-hidden="true">→</span></a>
+          <a href="../research/#who-decides"><span>Who Decides the Process?</span><span aria-hidden="true">→</span></a>
+          <a href="../research/"><span data-l="es">Todo en /research</span><span data-l="en">All in /research</span><span aria-hidden="true">→</span></a>
+        </nav>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Rody Vilchez · CIP–CGIAR · Lima, Perú (UTC−5)</span>
+      <div class="footer-links">
+        <a href="mailto:rody@rosewt.dev">rody@rosewt.dev</a>
+        <a href="https://github.com/R0SEWT" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/r0sewt/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <button type="button" data-cv-demo>CV ↓</button>
+        <a href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard">.vcf</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-action-bar" role="region" aria-label="Acciones rápidas de contacto">
+    <button type="button" class="mab-btn mab-btn--email" data-copy-text="rody@rosewt.dev">rody@rosewt.dev</button>
+    <button type="button" class="mab-btn mab-btn--cv" data-cv-demo>CV ↓</button>
+    <a class="mab-btn mab-btn--vcf" href="../rody.vcf" download="Rody-Vilchez.vcf" type="text/vcard"><span data-l="es">Guardar .vcf</span><span data-l="en">Save .vcf</span></a>
+  </div>
+
+  <script src="../app.js" defer></script>
+</body>
+</html>
